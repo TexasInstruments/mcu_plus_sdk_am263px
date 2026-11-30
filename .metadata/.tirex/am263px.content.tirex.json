@@ -23116,6 +23116,39 @@
         "resourceSubClass": [
             "example.general"
         ],
+        "description": "This example demonstrates disabling ECC check in SRAM ECC aggregator to observe uncorrected data CPU is R5FSS0-0 running NORTOS.",
+        "name": "sdl_ecc_check_disable_sram",
+        "location": "../../examples/sdl/ecc/sdl_ecc_check_disable_sram/am263px-cc/r5fss0-0_nortos/ti-arm-clang/example.projectspec",
+        "devtools": [
+            "TMDSCNCD263P"
+        ],
+        "kernel": [
+            "nortos"
+        ],
+        "compiler": [
+            "ticlang"
+        ],
+        "subCategories": [
+            "sdl",
+            "ecc",
+            "sdl_ecc_check_disable_sram",
+            "r5fss0-0_nortos"
+        ],
+        "mainCategories": [
+            [
+                "Examples",
+                "Development Tools"
+            ]
+        ]
+    },
+    {
+        "resourceType": "project.ccs",
+        "resourceClass": [
+            "example"
+        ],
+        "resourceSubClass": [
+            "example.general"
+        ],
         "description": "This example verifies ECC inject operations in single and double bits for PRU Scrubber CPU is R5FSS0-0 running FREERTOS.",
         "name": "sdl_ecc_pru_scrubber",
         "location": "../../examples/sdl/ecc/sdl_ecc_pru_scrubber/am263px/sdl_ecc_pru_scrubber_r5f0/am263px-cc/r5fss0-0_freertos/ti-arm-clang/example.projectspec",

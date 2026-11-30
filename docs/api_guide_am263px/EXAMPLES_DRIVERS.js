@@ -1556,36 +1556,36 @@ var EXAMPLES_DRIVERS =
       [ "Sample Output", "EXAMPLES_DRIVERS_OSPI_FLASH_XIP.html#autotoc_md2025", null ]
     ] ],
     [ " RL2 Example", "EXAMPLES_RL2.html", [
-      [ "Introduction", "EXAMPLES_RL2.html#autotoc_md4207", null ],
+      [ "Introduction", "EXAMPLES_RL2.html#autotoc_md4213", null ],
       [ "Supported Combinations", "EXAMPLES_RL2.html#EXAMPLES_RL2_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_RL2.html#autotoc_md4208", null ],
-      [ "Sample Output", "EXAMPLES_RL2.html#autotoc_md4209", null ],
-      [ "Description", "EXAMPLES_RL2.html#autotoc_md4210", null ]
+      [ "Steps to Run the Example", "EXAMPLES_RL2.html#autotoc_md4214", null ],
+      [ "Sample Output", "EXAMPLES_RL2.html#autotoc_md4215", null ],
+      [ "Description", "EXAMPLES_RL2.html#autotoc_md4216", null ]
     ] ],
     [ " FLC Example", "EXAMPLES_FLC.html", [
-      [ "Introduction", "EXAMPLES_FLC.html#autotoc_md4211", null ],
+      [ "Introduction", "EXAMPLES_FLC.html#autotoc_md4217", null ],
       [ "Supported Combinations", "EXAMPLES_FLC.html#EXAMPLES_FLC_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_FLC.html#autotoc_md4212", null ],
-      [ "Sample Output", "EXAMPLES_FLC.html#autotoc_md4213", null ]
+      [ "Steps to Run the Example", "EXAMPLES_FLC.html#autotoc_md4218", null ],
+      [ "Sample Output", "EXAMPLES_FLC.html#autotoc_md4219", null ]
     ] ],
     [ "RAT Example", "EXAMPLES_RAT.html", [
-      [ "Introduction", "EXAMPLES_RAT.html#autotoc_md4217", null ],
+      [ "Introduction", "EXAMPLES_RAT.html#autotoc_md4223", null ],
       [ "Supported Combinations", "EXAMPLES_RAT.html#EXAMPLES_RAT_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_RAT.html#autotoc_md4218", null ],
-      [ "Sample Output", "EXAMPLES_RAT.html#autotoc_md4219", null ],
-      [ "Description", "EXAMPLES_RAT.html#autotoc_md4220", null ]
+      [ "Steps to Run the Example", "EXAMPLES_RAT.html#autotoc_md4224", null ],
+      [ "Sample Output", "EXAMPLES_RAT.html#autotoc_md4225", null ],
+      [ "Description", "EXAMPLES_RAT.html#autotoc_md4226", null ]
     ] ],
     [ "Swap To Region B", "EXAMPLES_DRIVERS_SWAP_TO_B.html", [
-      [ "Introduction", "EXAMPLES_DRIVERS_SWAP_TO_B.html#autotoc_md4221", null ],
+      [ "Introduction", "EXAMPLES_DRIVERS_SWAP_TO_B.html#autotoc_md4227", null ],
       [ "Supported Combinations", "EXAMPLES_DRIVERS_SWAP_TO_B.html#EXAMPLES_DRIVERS_SWAP_TO_B_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_DRIVERS_SWAP_TO_B.html#autotoc_md4222", null ],
-      [ "Sample Output", "EXAMPLES_DRIVERS_SWAP_TO_B.html#autotoc_md4223", null ]
+      [ "Steps to Run the Example", "EXAMPLES_DRIVERS_SWAP_TO_B.html#autotoc_md4228", null ],
+      [ "Sample Output", "EXAMPLES_DRIVERS_SWAP_TO_B.html#autotoc_md4229", null ]
     ] ],
     [ "Using FOTA Agent (FSS Switch To B)", "EXAMPLES_DRIVERS_FOTA_AGENT.html", [
-      [ "Introduction", "EXAMPLES_DRIVERS_FOTA_AGENT.html#autotoc_md4214", null ],
+      [ "Introduction", "EXAMPLES_DRIVERS_FOTA_AGENT.html#autotoc_md4220", null ],
       [ "Supported Combinations", "EXAMPLES_DRIVERS_FOTA_AGENT.html#EXAMPLES_DRIVERS_FOTA_AGENT_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_DRIVERS_FOTA_AGENT.html#autotoc_md4215", null ],
-      [ "Sample Output", "EXAMPLES_DRIVERS_FOTA_AGENT.html#autotoc_md4216", null ]
+      [ "Steps to Run the Example", "EXAMPLES_DRIVERS_FOTA_AGENT.html#autotoc_md4221", null ],
+      [ "Sample Output", "EXAMPLES_DRIVERS_FOTA_AGENT.html#autotoc_md4222", null ]
     ] ],
     [ "PMIC ESM Level mode example", "EXAMPLES_PMIC_ESM_LEVEL_MODE.html", [
       [ "Introduction", "EXAMPLES_PMIC_ESM_LEVEL_MODE.html#autotoc_md1957", null ],

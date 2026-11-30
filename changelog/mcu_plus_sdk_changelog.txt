@@ -968452,3 +968452,81 @@ Date:   Wed Nov 25 14:47:34 2026 +0530
  .../sbl_enet/am64x-evm/r5fss0-0_nortos/ti-arm-clang/example.projectspec     |   2 +-
  10 files changed, 257 insertions(+), 5 deletions(-)
 
+========================================
+Changes from build on 2026-11-30 20:49:55
+Previous commit: 915a256fe59512ed74ed409d5f4cfe3a0ffd0df7
+Current commit: 68a5b906c991f8bf28568dc60b2be5467d422a82
+========================================
+
+commit 68a5b906c991f8bf28568dc60b2be5467d422a82
+Author: Rajesh Chinnasamy <rajesh.chinnasamy@ti.com>
+Date:   Tue Nov 3 19:06:19 2026 +0530
+
+    am26xx: ccm: fix the invert testcase
+    
+     - Updated baseaddress for both subsystem R5FSS0 and R5FSS1.
+     - No testcase changes as existed testcase PROC_SDL-2298 failure.
+     - Moved the static variable to source file and added const to make the
+       variable is more specific to the sdl/ccm api usage only.
+    
+    Fixes: PROC_SDL-10284
+    
+    Signed-off-by: Rajesh Chinnasamy <rajesh.chinnasamy@ti.com>
+
+ source/sdl/r5/v0/am261x/sdl_ccm.c      |  7 +++++++
+ source/sdl/r5/v0/am261x/sdl_soc_ccm.h  | 10 ----------
+ source/sdl/r5/v0/am263px/sdl_ccm.c     | 28 +++++++++++++++++++---------
+ source/sdl/r5/v0/am263px/sdl_soc_ccm.h | 12 ------------
+ source/sdl/r5/v0/am263x/sdl_ccm.c      |  8 ++++++++
+ source/sdl/r5/v0/am263x/sdl_soc_ccm.h  | 11 -----------
+ 6 files changed, 34 insertions(+), 42 deletions(-)
+
+commit f9bc6cc900c3a59a0b0e116708a670c04e23ad86
+Author: ENT\a0500301 <j-gundavarapu@ti.com>
+Date:   Mon Nov 2 13:01:48 2026 +0530
+
+    am263x/am263px: sdl: add ecc example
+    
+     - Added example for ECC check disable workaround
+       for ECC SEC misalignment access issue
+    
+    Fixes: PROC_SDL-10385
+    
+    Signed-off-by: Jagadish Gundavarapu <j-gundavarapu@ti.com>
+
+ .metadata/.tirex/am263px.content.tirex.json                                 |  33 ++++
+ .metadata/.tirex/am263x.content.tirex.json                                  |  33 ++++
+ .project/device/project_am263px.js                                          |   1 +
+ .project/device/project_am263x.js                                           |   1 +
+ docs_src/docs/api_guide/device/am263px/examples.cfg                         |   1 +
+ docs_src/docs/api_guide/device/am263x/examples.cfg                          |   1 +
+ docs_src/docs/api_guide/examples/examples_sdl.md                            |   1 +
+ docs_src/docs/api_guide/examples/sdl/ecc_check_disable.md                   |  70 +++++++
+ examples/sdl/ecc/sdl_ecc_check_disable_sram/.project/project.js             |  14 ++
+ examples/sdl/ecc/sdl_ecc_check_disable_sram/.project/project_am263px.js     | 118 ++++++++++++
+ examples/sdl/ecc/sdl_ecc_check_disable_sram/.project/project_am263x.js      | 118 ++++++++++++
+ .../sdl_ecc_check_disable_sram/am263px-cc/r5fss0-0_nortos/example.syscfg    | 248 +++++++++++++++++++++++++
+ .../sdl/ecc/sdl_ecc_check_disable_sram/am263px-cc/r5fss0-0_nortos/main.c    |  50 +++++
+ .../am263px-cc/r5fss0-0_nortos/ti-arm-clang/example.projectspec             | 117 ++++++++++++
+ .../am263px-cc/r5fss0-0_nortos/ti-arm-clang/makefile                        | 358 ++++++++++++++++++++++++++++++++++++
+ .../am263px-cc/r5fss0-0_nortos/ti-arm-clang/makefile.defs                   |  14 ++
+ .../am263px-cc/r5fss0-0_nortos/ti-arm-clang/makefile_ccs_bootimage_gen      | 109 +++++++++++
+ .../am263px-cc/r5fss0-0_nortos/ti-arm-clang/makefile_projectspec            |  17 ++
+ .../am263px-cc/r5fss0-0_nortos/ti-arm-clang/syscfg_c.rov.xs                 |   8 +
+ .../ecc/sdl_ecc_check_disable_sram/am263x-cc/r5fss0-0_nortos/example.syscfg | 255 +++++++++++++++++++++++++
+ .../sdl/ecc/sdl_ecc_check_disable_sram/am263x-cc/r5fss0-0_nortos/main.c     |  50 +++++
+ .../am263x-cc/r5fss0-0_nortos/ti-arm-clang/example.projectspec              | 117 ++++++++++++
+ .../am263x-cc/r5fss0-0_nortos/ti-arm-clang/makefile                         | 358 ++++++++++++++++++++++++++++++++++++
+ .../am263x-cc/r5fss0-0_nortos/ti-arm-clang/makefile.defs                    |  14 ++
+ .../am263x-cc/r5fss0-0_nortos/ti-arm-clang/makefile_ccs_bootimage_gen       | 109 +++++++++++
+ .../am263x-cc/r5fss0-0_nortos/ti-arm-clang/makefile_projectspec             |  17 ++
+ .../am263x-cc/r5fss0-0_nortos/ti-arm-clang/syscfg_c.rov.xs                  |   8 +
+ examples/sdl/ecc/sdl_ecc_check_disable_sram/ecc_main.c                      | 102 ++++++++++
+ examples/sdl/ecc/sdl_ecc_check_disable_sram/ecc_main.h                      |  74 ++++++++
+ examples/sdl/ecc/sdl_ecc_check_disable_sram/ecc_trigger.c                   | 226 +++++++++++++++++++++++
+ makefile.am263px                                                            |  13 ++
+ makefile.am263x                                                             |  13 ++
+ makefile_projectspec.am263px                                                |  13 ++
+ makefile_projectspec.am263x                                                 |  13 ++
+ 34 files changed, 2694 insertions(+)
+

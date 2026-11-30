@@ -46,13 +46,13 @@ var EXAMPLES_SDL =
       [ "Sample Output", "EXAMPLES_SDL_DCC.html#autotoc_md3850", null ]
     ] ],
     [ "SDL RTI", "EXAMPLES_SDL_RTI.html", [
-      [ "Introduction", "EXAMPLES_SDL_RTI.html#autotoc_md3953", [
-        [ "Use Cases", "EXAMPLES_SDL_RTI.html#autotoc_md3954", null ]
+      [ "Introduction", "EXAMPLES_SDL_RTI.html#autotoc_md3959", [
+        [ "Use Cases", "EXAMPLES_SDL_RTI.html#autotoc_md3960", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_RTI.html#EXAMPLES_SDL_RTI_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_RTI.html#autotoc_md3955", null ],
-      [ "See Also", "EXAMPLES_SDL_RTI.html#autotoc_md3956", null ],
-      [ "Sample Output", "EXAMPLES_SDL_RTI.html#autotoc_md3957", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_RTI.html#autotoc_md3961", null ],
+      [ "See Also", "EXAMPLES_SDL_RTI.html#autotoc_md3962", null ],
+      [ "Sample Output", "EXAMPLES_SDL_RTI.html#autotoc_md3963", null ]
     ] ],
     [ "SDL MCRC Auto CPU", "EXAMPLES_SDL_MCRC_AUTO_CPU.html", [
       [ "Introduction", "EXAMPLES_SDL_MCRC_AUTO_CPU.html#autotoc_md3851", [
@@ -118,93 +118,93 @@ var EXAMPLES_SDL =
       [ "Sample Output", "EXAMPLES_SDL_ECC_MCAN.html#autotoc_md3905", null ]
     ] ],
     [ "SDL ECC ICSSM", "EXAMPLES_SDL_ECC_ICSSM.html", [
-      [ "Introduction", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3941", [
-        [ "Use Cases", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3942", null ]
+      [ "Introduction", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3947", [
+        [ "Use Cases", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3948", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_ECC_ICSSM.html#EXAMPLES_SDL_ECC_ICSSM_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3943", null ],
-      [ "See Also", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3944", null ],
-      [ "Sample Output", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3945", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3949", null ],
+      [ "See Also", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3950", null ],
+      [ "Sample Output", "EXAMPLES_SDL_ECC_ICSSM.html#autotoc_md3951", null ]
     ] ],
     [ "SDL ECC MSS TPTC", "EXAMPLES_SDL_ECC_MSS_TPTC.html", [
-      [ "Introduction", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3946", [
-        [ "Use Cases", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3947", null ]
+      [ "Introduction", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3952", [
+        [ "Use Cases", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3953", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_ECC_MSS_TPTC.html#EXAMPLES_SDL_ECC_MSS_TPTC_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3948", null ],
-      [ "See Also", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3949", null ],
-      [ "Sample Output", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3950", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3954", null ],
+      [ "See Also", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3955", null ],
+      [ "Sample Output", "EXAMPLES_SDL_ECC_MSS_TPTC.html#autotoc_md3956", null ]
     ] ],
     [ "SDL PBIST", "EXAMPLES_SDL_PBIST.html", [
-      [ "Introduction", "EXAMPLES_SDL_PBIST.html#autotoc_md3958", [
-        [ "Use Cases", "EXAMPLES_SDL_PBIST.html#autotoc_md3959", null ]
+      [ "Introduction", "EXAMPLES_SDL_PBIST.html#autotoc_md3964", [
+        [ "Use Cases", "EXAMPLES_SDL_PBIST.html#autotoc_md3965", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_PBIST.html#EXAMPLES_SDL_PBIST_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_PBIST.html#autotoc_md3960", null ],
-      [ "See Also", "EXAMPLES_SDL_PBIST.html#autotoc_md3961", null ],
-      [ "Sample Output", "EXAMPLES_SDL_PBIST.html#autotoc_md3962", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_PBIST.html#autotoc_md3966", null ],
+      [ "See Also", "EXAMPLES_SDL_PBIST.html#autotoc_md3967", null ],
+      [ "Sample Output", "EXAMPLES_SDL_PBIST.html#autotoc_md3968", null ]
     ] ],
     [ "SDL CCM", "EXAMPLES_SDL_CCM.html", [
-      [ "Introduction", "EXAMPLES_SDL_CCM.html#autotoc_md3963", [
-        [ "Use Cases", "EXAMPLES_SDL_CCM.html#autotoc_md3964", null ]
+      [ "Introduction", "EXAMPLES_SDL_CCM.html#autotoc_md3969", [
+        [ "Use Cases", "EXAMPLES_SDL_CCM.html#autotoc_md3970", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_CCM.html#EXAMPLES_SDL_CCM_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_CCM.html#autotoc_md3965", null ],
-      [ "Steps to Test the Example", "EXAMPLES_SDL_CCM.html#autotoc_md3966", null ],
-      [ "See Also", "EXAMPLES_SDL_CCM.html#autotoc_md3967", null ],
-      [ "Sample Output", "EXAMPLES_SDL_CCM.html#autotoc_md3968", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_CCM.html#autotoc_md3971", null ],
+      [ "Steps to Test the Example", "EXAMPLES_SDL_CCM.html#autotoc_md3972", null ],
+      [ "See Also", "EXAMPLES_SDL_CCM.html#autotoc_md3973", null ],
+      [ "Sample Output", "EXAMPLES_SDL_CCM.html#autotoc_md3974", null ]
     ] ],
     [ "SDL STC Example", "EXAMPLES_SDL_STC.html", [
-      [ "Introduction", "EXAMPLES_SDL_STC.html#autotoc_md3969", [
-        [ "Use Cases", "EXAMPLES_SDL_STC.html#autotoc_md3970", null ]
+      [ "Introduction", "EXAMPLES_SDL_STC.html#autotoc_md3975", [
+        [ "Use Cases", "EXAMPLES_SDL_STC.html#autotoc_md3976", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_STC.html#EXAMPLES_SDL_STC_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_STC.html#autotoc_md3971", null ],
-      [ "See Also", "EXAMPLES_SDL_STC.html#autotoc_md3972", null ],
-      [ "Sample Output", "EXAMPLES_SDL_STC.html#autotoc_md3973", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_STC.html#autotoc_md3977", null ],
+      [ "See Also", "EXAMPLES_SDL_STC.html#autotoc_md3978", null ],
+      [ "Sample Output", "EXAMPLES_SDL_STC.html#autotoc_md3979", null ]
     ] ],
     [ "SDL ECC BUS SAFETY", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html", [
-      [ "Introduction", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3974", null ],
-      [ "Note", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3975", [
-        [ "Use Cases On AM263X in R5 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3976", null ],
-        [ "Use Cases On AM263PX in R5 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3977", null ],
-        [ "Use Cases On AM273X in R5 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3978", null ],
-        [ "Use Cases On AWR294X in R5 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3979", null ],
-        [ "Use Cases On AWR294X in C66 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3980", null ],
-        [ "Use Cases On AM273X in C66 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3981", null ]
+      [ "Introduction", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3980", null ],
+      [ "Note", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3981", [
+        [ "Use Cases On AM263X in R5 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3982", null ],
+        [ "Use Cases On AM263PX in R5 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3983", null ],
+        [ "Use Cases On AM273X in R5 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3984", null ],
+        [ "Use Cases On AWR294X in R5 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3985", null ],
+        [ "Use Cases On AWR294X in C66 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3986", null ],
+        [ "Use Cases On AM273X in C66 Core", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3987", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3982", null ],
-      [ "See Also", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3983", null ],
-      [ "Sample Output", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3984", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3988", null ],
+      [ "See Also", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3989", null ],
+      [ "Sample Output", "EXAMPLES_SDL_ECC_BUS_SAFETY_MAIN.html#autotoc_md3990", null ]
     ] ],
     [ "SDL ECC TCM", "EXAMPLES_SDL_TCM_PARITY.html", [
-      [ "Introduction", "EXAMPLES_SDL_TCM_PARITY.html#autotoc_md3985", null ],
+      [ "Introduction", "EXAMPLES_SDL_TCM_PARITY.html#autotoc_md3991", null ],
       [ "Supported Combinations", "EXAMPLES_SDL_TCM_PARITY.html#EXAMPLES_SDL_TCM_PARITY_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_TCM_PARITY.html#autotoc_md3986", null ],
-      [ "See Also", "EXAMPLES_SDL_TCM_PARITY.html#autotoc_md3987", null ],
-      [ "Sample Output", "EXAMPLES_SDL_TCM_PARITY.html#autotoc_md3988", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_TCM_PARITY.html#autotoc_md3992", null ],
+      [ "See Also", "EXAMPLES_SDL_TCM_PARITY.html#autotoc_md3993", null ],
+      [ "Sample Output", "EXAMPLES_SDL_TCM_PARITY.html#autotoc_md3994", null ]
     ] ],
     [ "SDL ECC DMA", "EXAMPLES_SDL_DMA_PARITY.html", [
-      [ "Introduction", "EXAMPLES_SDL_DMA_PARITY.html#autotoc_md3989", null ],
+      [ "Introduction", "EXAMPLES_SDL_DMA_PARITY.html#autotoc_md3995", null ],
       [ "Supported Combinations", "EXAMPLES_SDL_DMA_PARITY.html#EXAMPLES_SDL_DMA_PARITY_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_DMA_PARITY.html#autotoc_md3990", null ],
-      [ "See Also", "EXAMPLES_SDL_DMA_PARITY.html#autotoc_md3991", null ],
-      [ "Sample Output", "EXAMPLES_SDL_DMA_PARITY.html#autotoc_md3992", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_DMA_PARITY.html#autotoc_md3996", null ],
+      [ "See Also", "EXAMPLES_SDL_DMA_PARITY.html#autotoc_md3997", null ],
+      [ "Sample Output", "EXAMPLES_SDL_DMA_PARITY.html#autotoc_md3998", null ]
     ] ],
     [ "SDL R5FCPU_UTILS Example", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html", [
-      [ "Introduction", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md3993", [
-        [ "Use Cases", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md3994", null ]
+      [ "Introduction", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md3999", [
+        [ "Use Cases", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md4000", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#EXAMPLES_SDL_RESET_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md3995", null ],
-      [ "See Also", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md3996", null ],
-      [ "Sample Output", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md3997", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md4001", null ],
+      [ "See Also", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md4002", null ],
+      [ "Sample Output", "EXAMPLES_SDL_R5F_CPU_STATIC_REGISTER.html#autotoc_md4003", null ]
     ] ],
     [ "SDL INTEGRATED MCAN EXAMPLE", "EXAMPLES_SDL_INTEGRATED_MCAN.html", [
       [ "Introduction", "EXAMPLES_SDL_INTEGRATED_MCAN.html#EXAMPLES_SDL_MCAN_INTRO", null ],
       [ "Overview", "EXAMPLES_SDL_INTEGRATED_MCAN.html#EXAMPLES_SDL_MCAN_OVERVIEW", null ],
-      [ "SDL Diagnostics", "EXAMPLES_SDL_INTEGRATED_MCAN.html#autotoc_md3951", [
+      [ "SDL Diagnostics", "EXAMPLES_SDL_INTEGRATED_MCAN.html#autotoc_md3957", [
         [ "Common ESM", "EXAMPLES_SDL_INTEGRATED_MCAN.html#EXAMPLES_SDL_MCAN_COMMONESM", null ]
       ] ],
       [ "FreeRTOS Tasks", "EXAMPLES_SDL_INTEGRATED_MCAN.html#EXAMPLES_SDL_MCAN_FREERTOSTASKS", null ],
@@ -217,7 +217,7 @@ var EXAMPLES_SDL =
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_INTEGRATED_MCAN.html#EXAMPLES_SDL_MCAN_COMBOS", null ],
       [ "Steps to Run the Example", "EXAMPLES_SDL_INTEGRATED_MCAN.html#EXAMPLES_SDL_MCAN_STEPSTORUN", null ],
-      [ "Steps to Test the Example", "EXAMPLES_SDL_INTEGRATED_MCAN.html#autotoc_md3952", null ],
+      [ "Steps to Test the Example", "EXAMPLES_SDL_INTEGRATED_MCAN.html#autotoc_md3958", null ],
       [ "See Also", "EXAMPLES_SDL_INTEGRATED_MCAN.html#EXAMPLES_SDL_MCAN_SEEALSO", null ],
       [ "Sample Output", "EXAMPLES_SDL_INTEGRATED_MCAN.html#EXAMPLES_SDL_MCAN_SAMPLEOUT", null ]
     ] ],
@@ -273,31 +273,42 @@ var EXAMPLES_SDL =
         ] ]
       ] ]
     ] ],
+    [ "SDL ECC Disable Check", "EXAMPLES_SDL_ECC_DISABLE_CHECK.html", [
+      [ "Introduction", "EXAMPLES_SDL_ECC_DISABLE_CHECK.html#autotoc_md3941", [
+        [ "Use Cases", "EXAMPLES_SDL_ECC_DISABLE_CHECK.html#autotoc_md3942", [
+          [ "Limitation", "EXAMPLES_SDL_ECC_DISABLE_CHECK.html#autotoc_md3943", null ]
+        ] ]
+      ] ],
+      [ "Supported Combinations", "EXAMPLES_SDL_ECC_DISABLE_CHECK.html#EXAMPLES_SDL_ECC_DISABLE_CHECK_COMBOS", null ],
+      [ "Steps to Run the Example", "EXAMPLES_SDL_ECC_DISABLE_CHECK.html#autotoc_md3944", null ],
+      [ "See Also", "EXAMPLES_SDL_ECC_DISABLE_CHECK.html#autotoc_md3945", null ],
+      [ "Sample Output", "EXAMPLES_SDL_ECC_DISABLE_CHECK.html#autotoc_md3946", null ]
+    ] ],
     [ "SDL TMU ROM_CHECKSUM Example", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html", [
-      [ "Introduction", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md3998", [
-        [ "Use Cases", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md3999", null ]
+      [ "Introduction", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md4004", [
+        [ "Use Cases", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md4005", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#EXAMPLES_SDL_ROM_CHECKSUM_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md4000", null ],
-      [ "See Also", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md4001", null ],
-      [ "Sample Output", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md4002", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md4006", null ],
+      [ "See Also", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md4007", null ],
+      [ "Sample Output", "EXAMPLES_SDL_TMU_ROM_CHECKSUM.html#autotoc_md4008", null ]
     ] ],
     [ "SDL STOG Example", "EXAMPLES_SDL_STOG.html", [
-      [ "Introduction", "EXAMPLES_SDL_STOG.html#autotoc_md4003", [
-        [ "Use Cases", "EXAMPLES_SDL_STOG.html#autotoc_md4004", null ]
+      [ "Introduction", "EXAMPLES_SDL_STOG.html#autotoc_md4009", [
+        [ "Use Cases", "EXAMPLES_SDL_STOG.html#autotoc_md4010", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_STOG.html#EXAMPLES_SDL_STOG_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_STOG.html#autotoc_md4005", null ],
-      [ "See Also", "EXAMPLES_SDL_STOG.html#autotoc_md4006", null ],
-      [ "Sample Output", "EXAMPLES_SDL_STOG.html#autotoc_md4007", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_STOG.html#autotoc_md4011", null ],
+      [ "See Also", "EXAMPLES_SDL_STOG.html#autotoc_md4012", null ],
+      [ "Sample Output", "EXAMPLES_SDL_STOG.html#autotoc_md4013", null ]
     ] ],
     [ "SDL MCU VTM", "EXAMPLES_SDL_VTM.html", [
-      [ "Introduction", "EXAMPLES_SDL_VTM.html#autotoc_md4008", [
-        [ "Use Cases", "EXAMPLES_SDL_VTM.html#autotoc_md4009", null ]
+      [ "Introduction", "EXAMPLES_SDL_VTM.html#autotoc_md4014", [
+        [ "Use Cases", "EXAMPLES_SDL_VTM.html#autotoc_md4015", null ]
       ] ],
       [ "Supported Combinations", "EXAMPLES_SDL_VTM.html#EXAMPLES_SDL_VTM_COMBOS", null ],
-      [ "Steps to Run the Example", "EXAMPLES_SDL_VTM.html#autotoc_md4010", null ],
-      [ "See Also", "EXAMPLES_SDL_VTM.html#autotoc_md4011", null ],
-      [ "Sample Output", "EXAMPLES_SDL_VTM.html#autotoc_md4012", null ]
+      [ "Steps to Run the Example", "EXAMPLES_SDL_VTM.html#autotoc_md4016", null ],
+      [ "See Also", "EXAMPLES_SDL_VTM.html#autotoc_md4017", null ],
+      [ "Sample Output", "EXAMPLES_SDL_VTM.html#autotoc_md4018", null ]
     ] ]
 ];
