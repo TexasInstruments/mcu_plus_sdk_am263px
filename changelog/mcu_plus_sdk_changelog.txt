@@ -968530,3 +968530,32 @@ Date:   Mon Nov 2 13:01:48 2026 +0530
  makefile_projectspec.am263x                                                 |  13 ++
  34 files changed, 2694 insertions(+)
 
+========================================
+Changes from build on 2026-12-01 20:50:02
+Previous commit: 68a5b906c991f8bf28568dc60b2be5467d422a82
+Current commit: 678dcdbaae5f9f77bd53d353bbff37527183dc32
+========================================
+
+commit 678dcdbaae5f9f77bd53d353bbff37527183dc32
+Author: Rajesh Chinnasamy <rajesh.chinnasamy@ti.com>
+Date:   Tue Dec 1 18:59:19 2026 +0530
+
+    allsoc: sdl: fix cplus compiler flag
+    
+     - Updated _cplus to __cplus for linker error other compilers
+    
+    Fixes: PROC_SDL-10386
+    
+    Signed-off-by: Rajesh Chinnasamy <rajesh.chinnasamy@ti.com>
+
+ source/sdl/ecc_bus_safety/v0/soc/am273x/sdl_ecc_bus_safety_soc.h  | 4 ++--
+ source/sdl/ecc_bus_safety/v0/soc/awr294x/sdl_ecc_bus_safety_soc.h | 4 ++--
+ source/sdl/hwa/v0/sdl_hwa.h                                       | 4 ++--
+ source/sdl/hwa/v0/soc/am273x/sdl_hwa_soc.h                        | 4 ++--
+ source/sdl/hwa/v0/soc/awr294x/sdl_hwa_soc.h                       | 4 ++--
+ source/sdl/mcrc/v0/soc/am243x/sdl_mcrc_soc.h                      | 4 ++--
+ source/sdl/mcrc/v0/soc/am273x/sdl_mcrc_soc.h                      | 4 ++--
+ source/sdl/mcrc/v0/soc/am64x/sdl_mcrc_soc.h                       | 4 ++--
+ source/sdl/mcrc/v0/soc/awr294x/sdl_mcrc_soc.h                     | 4 ++--
+ 9 files changed, 18 insertions(+), 18 deletions(-)
+
