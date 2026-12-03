@@ -1,8 +1,15 @@
 
 let common = system.getScript("/common");
 let soc = system.getScript(`/drivers/mcu_pbist/soc/mcu_pbist_${common.getSocName()}`);
+let isMultiPbistSoc = (common.getSocName() == "am64x" || common.getSocName() == "am243x");
 
 function getInstanceConfig(moduleInstance) {
+    if (!isMultiPbistSoc) {
+        return {
+            ...moduleInstance,
+        };
+    }
+
     let pbistConfig = getPbistConfig(moduleInstance);
 
     return {
@@ -56,41 +63,63 @@ function getPbistConfig(instance)
 }
 
 function getConfigurables() {
-    let pbistConfig = soc.getSdlMcuPbistInstanceConfig();
-    var pbistInstances = [];
+    let configurables;
+    if (isMultiPbistSoc) {
+        let pbistConfig = soc.getSdlMcuPbistInstanceConfig();
+        var pbistInstances = [];
 
-    for (var i = 0; i < pbistConfig.length; i++)
-    {
-        pbistInstances.push(pbistConfig[i].instance);
+        for (var i = 0; i < pbistConfig.length; i++)
+        {
+            pbistInstances.push(pbistConfig[i].instance);
+        }
+
+        let pbistChecks = pbistInstances.map(checkerInstance => ({
+            name: `${checkerInstance}`,
+            displayName: `${checkerInstance}`,
+            description: `${checkerInstance}`,
+            default: (checkerInstance === "SDL_PBIST_INST_MCU"),
+        }));
+
+        configurables = [
+            {
+                name: "enableMcuPbist",
+                displayName: "Start PBIST On System Init",
+                description: "Start selected PBIST instances on System_init()",
+                default: true,
+            },
+            {
+                name: "pbistInsts",
+                displayName: "Select PBIST Instances",
+                description: "PBIST tests of all selected instances will run during System_init()",
+                collapsed: false,
+                config: pbistChecks,
+            },
+        ];
     }
-
-    let pbistChecks = pbistInstances.map(checkerInstance => ({
-        name: `${checkerInstance}`,
-        displayName: `${checkerInstance}`,
-        description: `${checkerInstance}`,
-        default: (checkerInstance === "SDL_PBIST_INST_MCU"),
-    }));
-
-    let configurables = [
-        {
-            name: "enableMcuPbist",
-            displayName: "Start PBIST On System Init",
-            description: "Start selected PBIST instances on System_init()",
-            default: true,
-        },
-        {
-            name: "pbistInsts",
-            displayName: "Select PBIST Instances",
-            description: "PBIST tests of all selected instances will run during System_init()",
-            collapsed: false,
-            config: pbistChecks,
-        },
-    ];
+    else
+    {
+        configurables = [
+            {
+                name: "enableMcuPbist",
+                displayName: "Start MCU PBIST On System Init",
+                description: `Start MCU PBIST On System_Init()`,
+                default: true,
+            },
+        ];
+    }
 
     return configurables;
 }
 
 function validate(instance, report) {
+    if (!isMultiPbistSoc) {
+        if (instance.enableMcuPbist == false)
+        {
+            report.logError("Enable PBIST", instance, "enableMcuPbist");
+        }
+        return;
+    }
+
     let pbistConfig = getPbistConfig(instance);
 
     if (instance.enableMcuPbist && pbistConfig.selectedInstances.length === 0)

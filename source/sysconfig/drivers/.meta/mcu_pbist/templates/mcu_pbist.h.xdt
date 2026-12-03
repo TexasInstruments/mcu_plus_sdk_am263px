@@ -3,9 +3,11 @@
     let soc = system.getScript(`/drivers/mcu_pbist/soc/mcu_pbist_${common.getSocName()}`);
     let module = system.modules['/drivers/mcu_pbist/mcu_pbist'];
     let instance = module.$instances[0];
-    let config = module.getInstanceConfig(instance);
+    let isMultiPbistSoc = (common.getSocName() == "am64x" || common.getSocName() == "am243x");
+    let config = isMultiPbistSoc ? module.getInstanceConfig(instance) : null;
 %%}
 % if (instance.enableMcuPbist){
+% if (isMultiPbistSoc){
 /*
  * PBIST
  */
@@ -45,4 +47,24 @@ typedef struct PBIST_TestHandle_s
 
 int32_t SDL_PBIST_startAllTests(bool runPosTest);
 int32_t SDL_PBIST_completeAllTests(void);
+% } else {
+/*
+ * PBIST
+ */
+#include <drivers/hw_include/cslr_soc.h>
+#include <kernel/dpl/AddrTranslateP.h>
+#include <sdl/include/sdl_types.h>
+#include <sdl/dpl/sdl_dpl.h>
+#include <sdl/sdl_pbist.h>
+
+extern CSL_top_ctrlRegs * ptrTopCtrlRegs;
+
+/*
+ * Timeout for the PBIST/LBIST completion
+ */
+#define SDL_BIST_MAX_TIMEOUT_VALUE       (10000000u)
+#define PBIST_NOT_DONE        (0U)
+#define PBIST_DONE            (1U)
+#define SDL_PBIST_TEST        (0U)
+% }
 % }

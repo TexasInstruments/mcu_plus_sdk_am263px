@@ -79806,3 +79806,60 @@ Date:   Thu Nov 26 19:00:30 2026 +0530
  utils/include/enet_udmautils.h                                              |   202 +
  6958 files changed, 1241198 insertions(+)
 
+========================================
+Changes from build on 2026-12-03 20:49:09
+Previous commit: a8e7e7453e04b1f28108779d6793ea3cdfe483af
+Current commit: af6a48c77dcc9eeedb2b29fc613796bdffe20026
+========================================
+
+commit af6a48c77dcc9eeedb2b29fc613796bdffe20026
+Author: thilak <t-karanam@ti.com>
+Date:   Wed Dec 2 12:23:29 2026 +0530
+
+    am275x: examples: Audio Demo and EST Demo Fixes
+    
+    - Change the UART Instance for EST Example to
+      the Default Demo UART instance.
+    - Fix the clock source for Industrial PHY version
+      of aafpcm_audio_demo demo.
+    
+    Fixes: SITSW-13754
+    
+    Signed-off-by: Thilak <t-karanam@ti.com>
+
+ .../am275x-evm-dp83867/am275x-evm/r5fss0-0_freertos/example.syscfg          | 94 ++++++++++++++++++-------------------
+ examples/tsn/aafpcm_audio_demo/common_files/demo_task.c                     |  4 ++
+ 2 files changed, 49 insertions(+), 49 deletions(-)
+
+commit 7d26e5e7b75408be4696f0d1ef98c14910d89a48
+Author: Souraduti Parui <s-parui@ti.com>
+Date:   Mon Nov 30 15:39:36 2026 +0530
+
+    am62x: est: disable second mac port
+    
+    - EST example expects onlyone MAC port
+      therefore desabled the macPort2
+    
+    Fixes: SITSW-13883
+    
+    Signed-off-by: Souraduti Parui <s-parui@ti.com>
+
+ examples/enet_cpsw_est/am62x-sk/a53ss0-0_freertos/example.syscfg | 103 ++++++++++++++++++++++++-----------------------
+ 1 file changed, 52 insertions(+), 51 deletions(-)
+
+commit d214374d8f94d1febc09134ec2255735a1d25dd3
+Author: Souraduti Parui <s-parui@ti.com>
+Date:   Mon Nov 30 15:35:04 2026 +0530
+
+    am62x: phy: update phy state handler
+    
+    - Phy State handler task is increased
+      as this runs on A53 core
+    
+    Fixes: SITSW-13882
+    
+    Signed-off-by: Souraduti Parui <s-parui@ti.com>
+
+ sysconfig/networking/.meta/enet_cpsw/templates/enet_init.c.xdt | 4 ++++
+ 1 file changed, 4 insertions(+)
+
