@@ -79863,3 +79863,83 @@ Date:   Mon Nov 30 15:35:04 2026 +0530
  sysconfig/networking/.meta/enet_cpsw/templates/enet_init.c.xdt | 4 ++++
  1 file changed, 4 insertions(+)
 
+========================================
+Changes from build on 2026-12-04 20:47:08
+Previous commit: af6a48c77dcc9eeedb2b29fc613796bdffe20026
+Current commit: 8316c007ec716e6adc3796d9647994fc725ed774
+========================================
+
+commit 8316c007ec716e6adc3796d9647994fc725ed774
+Author: thilak <t-karanam@ti.com>
+Date:   Tue Nov 24 15:31:13 2026 +0530
+
+    allsocs: Print stats for layer2_performance benchmark
+    
+    - Print min, P50, P99 of Tx and Rx Latency numbers in
+      layer2_performance benchmark test application.
+    
+    Fixes: SITSW-13714
+    
+    Signed-off-by: Thilak <t-karanam@ti.com>
+
+ test/performance_benchmarks/ethernet_cpsw/layer2_performance/loopback_test.c | 31 +++++++++++++++++++++++++++++++
+ 1 file changed, 31 insertions(+)
+
+commit 201b7e789017508383017be36c02868391bb50ae
+Author: thilak <t-karanam@ti.com>
+Date:   Tue Nov 24 14:26:38 2026 +0530
+
+    am275x/am62dx/am62px/am62x: enet: Port layer2_performance benchmark
+    
+    - Add .project/project_{am275x,am62dx,am62px,am62x}.js so the layer2
+      performance test can be generated for these SoCs. They are derived
+      from the loopback_phy_end project files and keep the shared
+      loopback_*.c sources linked from the test root.
+    - Add am275x-evm-dp83867 (r5fss0-0), am62dx-evm-dp83867 (mcu-r5fss0-0),
+      am62px-sk (wkup-r5fss0-0) and am62x-sk (a53ss0-0) board folders with
+      example.syscfg, linker.cmd, main.c, makefiles and projectspec taken
+      from the loopback_phy_end example, so the device-specific PHY and
+      CPSW configuration matches the existing enet loopback example.
+    
+    Fixes: SITSW-13714
+    
+    Signed-off-by: Thilak <t-karanam@ti.com>
+
+ .../ethernet_cpsw/layer2_performance/.project/project_am275x.js             | 211 ++++++++++++++++++++
+ .../ethernet_cpsw/layer2_performance/.project/project_am62dx.js             | 211 ++++++++++++++++++++
+ .../ethernet_cpsw/layer2_performance/.project/project_am62px.js             | 384 ++++++++++++++++++++++++++++++++++++
+ .../ethernet_cpsw/layer2_performance/.project/project_am62x.js              | 285 ++++++++++++++++++++++++++
+ .../am275x-evm-dp83867/am275x-evm/r5fss0-0_freertos/example.syscfg          | 122 ++++++++++++
+ .../am275x-evm-dp83867/am275x-evm/r5fss0-0_freertos/main.c                  |  99 ++++++++++
+ .../am275x-evm/r5fss0-0_freertos/ti-arm-clang/example.projectspec           | 137 +++++++++++++
+ .../am275x-evm-dp83867/am275x-evm/r5fss0-0_freertos/ti-arm-clang/linker.cmd | 127 ++++++++++++
+ .../am275x-evm-dp83867/am275x-evm/r5fss0-0_freertos/ti-arm-clang/makefile   | 344 ++++++++++++++++++++++++++++++++
+ .../am275x-evm/r5fss0-0_freertos/ti-arm-clang/makefile_ccs_bootimage_gen    |  97 +++++++++
+ .../am275x-evm/r5fss0-0_freertos/ti-arm-clang/makefile_projectspec          |  20 ++
+ .../am275x-evm/r5fss0-0_freertos/ti-arm-clang/syscfg_c.rov.xs               |  12 ++
+ .../am62dx-evm-dp83867/am62dx-evm/mcu-r5fss0-0_freertos/example.syscfg      | 125 ++++++++++++
+ .../am62dx-evm-dp83867/am62dx-evm/mcu-r5fss0-0_freertos/main.c              |  99 ++++++++++
+ .../am62dx-evm/mcu-r5fss0-0_freertos/ti-arm-clang/example.projectspec       | 136 +++++++++++++
+ .../am62dx-evm/mcu-r5fss0-0_freertos/ti-arm-clang/linker.cmd                | 118 +++++++++++
+ .../am62dx-evm/mcu-r5fss0-0_freertos/ti-arm-clang/makefile                  | 359 +++++++++++++++++++++++++++++++++
+ .../mcu-r5fss0-0_freertos/ti-arm-clang/makefile_ccs_bootimage_gen           | 109 ++++++++++
+ .../am62dx-evm/mcu-r5fss0-0_freertos/ti-arm-clang/makefile_projectspec      |  20 ++
+ .../am62dx-evm/mcu-r5fss0-0_freertos/ti-arm-clang/syscfg_c.rov.xs           |  12 ++
+ .../layer2_performance/am62px-sk/wkup-r5fss0-0_freertos/example.syscfg      | 170 ++++++++++++++++
+ .../layer2_performance/am62px-sk/wkup-r5fss0-0_freertos/main.c              | 124 ++++++++++++
+ .../am62px-sk/wkup-r5fss0-0_freertos/ti-arm-clang/example.projectspec       | 152 ++++++++++++++
+ .../am62px-sk/wkup-r5fss0-0_freertos/ti-arm-clang/linker.cmd                | 181 +++++++++++++++++
+ .../am62px-sk/wkup-r5fss0-0_freertos/ti-arm-clang/makefile                  | 379 +++++++++++++++++++++++++++++++++++
+ .../wkup-r5fss0-0_freertos/ti-arm-clang/makefile_ccs_bootimage_gen          | 108 ++++++++++
+ .../am62px-sk/wkup-r5fss0-0_freertos/ti-arm-clang/makefile_projectspec      |  20 ++
+ .../am62px-sk/wkup-r5fss0-0_freertos/ti-arm-clang/syscfg_c.rov.xs           |  12 ++
+ .../layer2_performance/am62x-sk/a53ss0-0_freertos/example.syscfg            | 114 +++++++++++
+ .../am62x-sk/a53ss0-0_freertos/gcc-aarch64/example.projectspec              | 136 +++++++++++++
+ .../layer2_performance/am62x-sk/a53ss0-0_freertos/gcc-aarch64/linker.cmd    |  98 +++++++++
+ .../layer2_performance/am62x-sk/a53ss0-0_freertos/gcc-aarch64/makefile      | 366 ++++++++++++++++++++++++++++++++++
+ .../am62x-sk/a53ss0-0_freertos/gcc-aarch64/makefile_ccs_bootimage_gen       | 138 +++++++++++++
+ .../am62x-sk/a53ss0-0_freertos/gcc-aarch64/makefile_projectspec             |  20 ++
+ .../am62x-sk/a53ss0-0_freertos/gcc-aarch64/syscfg_c.rov.xs                  |  12 ++
+ .../ethernet_cpsw/layer2_performance/am62x-sk/a53ss0-0_freertos/main.c      |  99 ++++++++++
+ 36 files changed, 5156 insertions(+)
+
