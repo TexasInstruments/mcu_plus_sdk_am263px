@@ -1023041,3 +1023041,33 @@ Date:   Tue Dec 1 16:10:55 2026 +0530
  tools/usb_test_scripts/usb_vendor_bulk_echo_test.py                         |   316 +
  54459 files changed, 9402186 insertions(+)
 
+========================================
+Changes from build on 2026-12-06 20:50:05
+Previous commit: a3daf4c57463b2cde633bdfc782827554dfa8b22
+Current commit: dad247dc5bdcfe383058bf73d0e29518924ffa40
+========================================
+
+commit dad247dc5bdcfe383058bf73d0e29518924ffa40
+Author: Enesh Manian <enesh.manian@ti.com>
+Date:   Fri Dec 4 02:11:50 2026 +0530
+
+    am64x/am243x: DPL Timer: Restore ClockP_usleep functionality
+    
+    - Restored ClockP_usleep for FreeRTOS DPL to its
+    behaviour before 19b5c2bc7b2
+    - Added ClockP_usleep_precision with the fixed
+    logic from 19b5c2bc7b2, which
+      sleeps whole ticks and busy-waits the remainder
+    so it never returns early
+    - Declared the new API in ClockP.h and updated
+    the ClockP API guide docs
+    
+    Fixes: SITSW-7868
+    
+    Signed-off-by: Enesh Manian <enesh.manian@ti.com>
+
+ docs_src/docs/api_guide/components/kernel/dpl/ClockP.md |  9 +++++++++
+ source/kernel/dpl/ClockP.h                              | 24 ++++++++++++++++++++++++
+ source/kernel/freertos/dpl/common/ClockP_freertos.c     | 31 ++++++++++++++++++++++++++-----
+ 3 files changed, 59 insertions(+), 5 deletions(-)
+
