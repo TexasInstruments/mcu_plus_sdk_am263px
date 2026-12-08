@@ -131,6 +131,17 @@ void ICSS_EMAC_resetTxQueues(ICSS_EMAC_Handle icssEmacHandle, uint8_t portNumber
             HW_WR_REG32(qdAddr, qdVal); /* rd_ptr | wr_ptr */
             HW_WR_REG32(qdAddr + 4U, 0x00000000U); /* busy_s, status, max_fill_level, overflow_cnt */
         }
+
+        /* Reset the port's TX collision queue descriptor and clear its collision slot */
+        qdAddr = dramBase
+                 + pStaticMMap->p0ColQueueDescOffset
+                 + (ICSS_EMAC_DEFAULT_FW_QD_SIZE * portNumber);
+        qdVal = ((uint32_t)bdOffsets[ICSS_EMAC_COLQUEUE] << 16U) | (uint32_t)bdOffsets[ICSS_EMAC_COLQUEUE];
+        HW_WR_REG32(qdAddr, qdVal);
+        HW_WR_REG32(qdAddr + 4U, 0x00000000U);
+
+        /* Clear colStatusAddr + 1 (Port 1) or + 2 (Port 2) */
+        HW_WR_REG8(dramBase + pStaticMMap->colStatusAddr + portNumber, 0x00U);
     }
     else
     {
