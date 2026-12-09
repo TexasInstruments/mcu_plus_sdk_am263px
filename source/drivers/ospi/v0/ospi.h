@@ -592,6 +592,29 @@ void OSPI_enableModeBitsRead(OSPI_Handle handle);
 uint32_t OSPI_getPhyEnableSuccess(OSPI_Handle handle);
 
 /**
+ *  \brief  This function sets the deviceType field in \ref OSPI_Object. Has to be called
+ *          from the flash/ram driver during open
+ *
+ *  \pre    OSPI controller has been opened using #OSPI_open()
+ *
+ *  \param  handle      An #OSPI_Handle returned from an #OSPI_open()
+ *  \param  deviceType  Type of memory device connected. Refer \ref OSPI_DeviceType
+ *
+ */
+void OSPI_setDeviceType(OSPI_Handle handle, uint32_t deviceType);
+
+/**
+ *  \brief  This function fetches the deviceType field in \ref OSPI_Object.
+ *
+ *  \pre    OSPI controller has been opened using #OSPI_open()
+ *
+ *  \param  handle  An #OSPI_Handle returned from an #OSPI_open()
+ *
+ *  \return Type of memory device connected. Refer \ref OSPI_DeviceType
+ */
+uint32_t OSPI_getDeviceType(OSPI_Handle handle);
+
+/**
  *  \brief  This function sets command mode bit
  *
  *  \pre    OSPI controller has been opened using #OSPI_open()

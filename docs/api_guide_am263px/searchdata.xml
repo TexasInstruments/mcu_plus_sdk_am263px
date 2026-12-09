@@ -72327,273 +72327,287 @@
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00603</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00604</field>
+    <field name="keywords"></field>
+    <field name="text">OSPI_setDeviceType OSPI_Handle handle uint32_t deviceType</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi.h</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00615</field>
+    <field name="keywords"></field>
+    <field name="text">uint32_t OSPI_getDeviceType OSPI_Handle handle</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi.h</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00626</field>
     <field name="keywords"></field>
     <field name="text">OSPI_cmdModeBitSet OSPI_Handle handle uint32_t enable</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00614</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00637</field>
     <field name="keywords"></field>
     <field name="text">OSPI_rdModeBitSet OSPI_Handle handle uint32_t enable</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00627</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00650</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_getProtocol OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00639</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00662</field>
     <field name="keywords"></field>
     <field name="text">OSPI_setProtocol OSPI_Handle handle uint32_t protocol</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00649</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00672</field>
     <field name="keywords"></field>
     <field name="text">OSPI_setDualOpCodeMode OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00659</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00682</field>
     <field name="keywords"></field>
     <field name="text">OSPI_clearDualOpCodeMode OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00671</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00694</field>
     <field name="keywords"></field>
     <field name="text">OSPI_setXferOpCodes OSPI_Handle handle uint8_t readCmd uint8_t pageProgCmd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00682</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00705</field>
     <field name="keywords"></field>
     <field name="text">OSPI_setCmdExtType OSPI_Handle handle uint32_t cmdExtType</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00693</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00716</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_enableDacMode OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00704</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00727</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_disableDacMode OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00715</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00738</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_getFlashDataBaseAddr OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00728</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00751</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_phyTuneDDR OSPI_Handle handle uint32_t flashOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00730</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00753</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_phyTuneSDR OSPI_Handle handle uint32_t flashOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00745</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00768</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_phyTuneGrapher OSPI_Handle handle uint32_t flashOffset uint8_t arrays</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00754</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00777</field>
     <field name="keywords"></field>
     <field name="text">OSPI_phyGetTuningData uint32_t tuningData uint32_t tuningDataSize</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00765</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00788</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_phyReadAttackVector OSPI_Handle handle uint32_t offset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00776</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00799</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_enablePhy OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00787</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00810</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_disablePhy OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00798</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00821</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_enablePhyPipeline OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00809</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00832</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_disablePhyPipeline OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00831</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00854</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_norFlashInit1s1s1s OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00845</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00868</field>
     <field name="keywords"></field>
     <field name="text">OSPI_norFlashSetCmds uint8_t rdCmd uint8_t wrCmd uint8_t eraseCmd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00858</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00881</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_norFlashReadId OSPI_Handle handle uint32_t manufacturerId uint32_t deviceId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00872</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00895</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_norFlashWrite OSPI_Handle handle uint32_t offset uint8_t buf uint32_t len</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00886</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00909</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_norFlashRead OSPI_Handle handle uint32_t offset uint8_t buf uint32_t len</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00900</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00923</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_norFlashReadSfdp OSPI_Handle handle uint32_t offset uint8_t buf uint32_t len</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00912</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00935</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_norFlashErase OSPI_Handle handle uint32_t address</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00925</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00948</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_configResetPin OSPI_Handle handle uint32_t config</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00938</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00961</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_configBaudrate OSPI_Handle handle uint32_t baud</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00950</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00973</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_readBaudRateDivFromReg OSPI_Handle handle uint32_t baudDiv</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00962</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00985</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_getBaudRateDivFromObj OSPI_Handle handle uint32_t baudDiv</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00974</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l00997</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_setResetPinStatus OSPI_Handle handle uint32_t pinStatus</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l00989</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l01012</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_phyValidateTuningPoint OSPI_Handle handle uint32_t flashOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l01001</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l01024</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_isValidateOtpEnable OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l01014</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l01037</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_setFrequency OSPI_Handle handle uint64_t inputClkFreq</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l01028</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l01051</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_setDelays OSPI_Handle handle uint32_t inputClkFreq</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l01042</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l01065</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_setBaudRateDiv OSPI_Handle handle uint32_t baudRateDiv</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l01053</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l01076</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_disableDdrRdCmds OSPI_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi.h</field>
-    <field name="url">ospi_2v0_2ospi_8h_source.html#l01067</field>
+    <field name="url">ospi_2v0_2ospi_8h_source.html#l01090</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_set1sProtocol OSPI_Handle handle</field>
   </doc>
@@ -72719,7 +72733,7 @@
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00163</field>
+    <field name="url">ospi__lld_8h_source.html#l00153</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
@@ -72740,14 +72754,21 @@
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00176</field>
+    <field name="url">ospi__lld_8h_source.html#l00166</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00180</field>
+    <field name="url">ospi__lld_8h_source.html#l00167</field>
+    <field name="keywords"></field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00178</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
@@ -72755,13 +72776,6 @@
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00182</field>
-    <field name="keywords"></field>
-    <field name="text"></field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00183</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
@@ -72824,6 +72838,13 @@
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00192</field>
+    <field name="keywords"></field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00193</field>
     <field name="keywords"></field>
     <field name="text"></field>
@@ -72831,21 +72852,14 @@
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00197</field>
+    <field name="url">ospi__lld_8h_source.html#l00195</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00208</field>
-    <field name="keywords"></field>
-    <field name="text"></field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00209</field>
+    <field name="url">ospi__lld_8h_source.html#l00199</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
@@ -72866,35 +72880,35 @@
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00214</field>
+    <field name="url">ospi__lld_8h_source.html#l00212</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00217</field>
+    <field name="url">ospi__lld_8h_source.html#l00213</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00218</field>
+    <field name="url">ospi__lld_8h_source.html#l00216</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00229</field>
+    <field name="url">ospi__lld_8h_source.html#l00219</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00230</field>
+    <field name="url">ospi__lld_8h_source.html#l00220</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
@@ -72908,1428 +72922,1477 @@
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00241</field>
+    <field name="url">ospi__lld_8h_source.html#l00232</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00242</field>
+    <field name="url">ospi__lld_8h_source.html#l00233</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00253</field>
+    <field name="url">ospi__lld_8h_source.html#l00243</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00256</field>
+    <field name="url">ospi__lld_8h_source.html#l00244</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00259</field>
+    <field name="url">ospi__lld_8h_source.html#l00255</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00262</field>
+    <field name="url">ospi__lld_8h_source.html#l00258</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00272</field>
+    <field name="url">ospi__lld_8h_source.html#l00261</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00276</field>
+    <field name="url">ospi__lld_8h_source.html#l00264</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00280</field>
+    <field name="url">ospi__lld_8h_source.html#l00274</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00284</field>
+    <field name="url">ospi__lld_8h_source.html#l00278</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00288</field>
+    <field name="url">ospi__lld_8h_source.html#l00282</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00292</field>
+    <field name="url">ospi__lld_8h_source.html#l00286</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00303</field>
+    <field name="url">ospi__lld_8h_source.html#l00290</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00307</field>
+    <field name="url">ospi__lld_8h_source.html#l00294</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00317</field>
+    <field name="url">ospi__lld_8h_source.html#l00305</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00321</field>
+    <field name="url">ospi__lld_8h_source.html#l00309</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00325</field>
+    <field name="url">ospi__lld_8h_source.html#l00319</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00347</field>
+    <field name="url">ospi__lld_8h_source.html#l00323</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00348</field>
+    <field name="url">ospi__lld_8h_source.html#l00327</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00361</field>
+    <field name="url">ospi__lld_8h_source.html#l00349</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00362</field>
+    <field name="url">ospi__lld_8h_source.html#l00350</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00373</field>
+    <field name="url">ospi__lld_8h_source.html#l00363</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00387</field>
+    <field name="url">ospi__lld_8h_source.html#l00364</field>
+    <field name="keywords"></field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00375</field>
+    <field name="keywords"></field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00390</field>
+    <field name="keywords"></field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00391</field>
+    <field name="keywords"></field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00405</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_Clock_getTicks void</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00398</field>
+    <field name="url">ospi__lld_8h_source.html#l00416</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_Clock_usecToTicks uint64_t usecs</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00406</field>
+    <field name="url">ospi__lld_8h_source.html#l00424</field>
     <field name="keywords"></field>
     <field name="text">void OSPI_Clock_usec uint32_t usecs</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00415</field>
+    <field name="url">ospi__lld_8h_source.html#l00433</field>
     <field name="keywords"></field>
     <field name="text">void OSPI_lld_InterruptCallback args</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00423</field>
+    <field name="url">ospi__lld_8h_source.html#l00441</field>
     <field name="keywords"></field>
     <field name="text">void OSPI_lld_dma_readCompleteCallback args</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00435</field>
+    <field name="url">ospi__lld_8h_source.html#l00453</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00437</field>
+    <field name="url">ospi__lld_8h_source.html#l00455</field>
     <field name="keywords"></field>
     <field name="text">uint32_t count</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00439</field>
+    <field name="url">ospi__lld_8h_source.html#l00457</field>
     <field name="keywords"></field>
     <field name="text">buf</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00441</field>
+    <field name="url">ospi__lld_8h_source.html#l00459</field>
     <field name="keywords"></field>
     <field name="text">uint32_t addrOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00443</field>
+    <field name="url">ospi__lld_8h_source.html#l00461</field>
     <field name="keywords"></field>
     <field name="text">uint32_t status</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00445</field>
+    <field name="url">ospi__lld_8h_source.html#l00463</field>
     <field name="keywords"></field>
     <field name="text">uint32_t dataLen</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00447</field>
+    <field name="url">ospi__lld_8h_source.html#l00465</field>
     <field name="keywords"></field>
     <field name="text">uint32_t transferOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00449</field>
+    <field name="url">ospi__lld_8h_source.html#l00467</field>
     <field name="keywords"></field>
     <field name="text">uint32_t transferTimeout</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00451</field>
+    <field name="url">ospi__lld_8h_source.html#l00469</field>
     <field name="keywords"></field>
     <field name="text">uint32_t state OSPI_Transaction</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00457</field>
+    <field name="url">ospi__lld_8h_source.html#l00475</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00459</field>
+    <field name="url">ospi__lld_8h_source.html#l00477</field>
     <field name="keywords"></field>
     <field name="text">uint8_t cmd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00461</field>
+    <field name="url">ospi__lld_8h_source.html#l00479</field>
     <field name="keywords"></field>
     <field name="text">uint32_t cmdAddr</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00464</field>
+    <field name="url">ospi__lld_8h_source.html#l00482</field>
     <field name="keywords"></field>
     <field name="text">uint8_t numAddrBytes</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00466</field>
+    <field name="url">ospi__lld_8h_source.html#l00484</field>
     <field name="keywords"></field>
     <field name="text">txDataBuf</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00468</field>
+    <field name="url">ospi__lld_8h_source.html#l00486</field>
     <field name="keywords"></field>
     <field name="text">uint32_t txDataLen</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00470</field>
+    <field name="url">ospi__lld_8h_source.html#l00488</field>
     <field name="keywords"></field>
     <field name="text">uint32_t writeTimeout OSPI_WriteCmdParams</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00476</field>
+    <field name="url">ospi__lld_8h_source.html#l00494</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00478</field>
+    <field name="url">ospi__lld_8h_source.html#l00496</field>
     <field name="keywords"></field>
     <field name="text">uint8_t cmd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00480</field>
+    <field name="url">ospi__lld_8h_source.html#l00498</field>
     <field name="keywords"></field>
     <field name="text">uint32_t cmdAddr</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00483</field>
+    <field name="url">ospi__lld_8h_source.html#l00501</field>
     <field name="keywords"></field>
     <field name="text">uint8_t numAddrBytes</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00485</field>
+    <field name="url">ospi__lld_8h_source.html#l00503</field>
     <field name="keywords"></field>
     <field name="text">uint8_t dummyBits</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00487</field>
+    <field name="url">ospi__lld_8h_source.html#l00505</field>
     <field name="keywords"></field>
     <field name="text">rxDataBuf</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00489</field>
+    <field name="url">ospi__lld_8h_source.html#l00507</field>
     <field name="keywords"></field>
     <field name="text">uint16_t rxDataLen</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00491</field>
+    <field name="url">ospi__lld_8h_source.html#l00509</field>
     <field name="keywords"></field>
     <field name="text">uint32_t readTimeout OSPI_ReadCmdParams</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00503</field>
+    <field name="url">ospi__lld_8h_source.html#l00521</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00505</field>
+    <field name="url">ospi__lld_8h_source.html#l00523</field>
     <field name="keywords"></field>
     <field name="text">uint32_t regionStartAddr</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00507</field>
+    <field name="url">ospi__lld_8h_source.html#l00525</field>
     <field name="keywords"></field>
     <field name="text">uint32_t regionSize OSPI_AddrRegion</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00522</field>
-    <field name="keywords"></field>
-    <field name="text"></field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00524</field>
-    <field name="keywords"></field>
-    <field name="text">int32_t ospiDmaChIndex OSPI_Params</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00538</field>
-    <field name="keywords"></field>
-    <field name="text"></field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00540</field>
     <field name="keywords"></field>
-    <field name="text">int32_t txDllLowWindowStart</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00541</field>
-    <field name="keywords"></field>
-    <field name="text">int32_t txDllLowWindowEnd</field>
+    <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00542</field>
     <field name="keywords"></field>
+    <field name="text">int32_t ospiDmaChIndex OSPI_Params</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00556</field>
+    <field name="keywords"></field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00558</field>
+    <field name="keywords"></field>
+    <field name="text">int32_t txDllLowWindowStart</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00559</field>
+    <field name="keywords"></field>
+    <field name="text">int32_t txDllLowWindowEnd</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00560</field>
+    <field name="keywords"></field>
     <field name="text">int32_t txDllHighWindowStart</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00543</field>
+    <field name="url">ospi__lld_8h_source.html#l00561</field>
     <field name="keywords"></field>
     <field name="text">int32_t txDllHighWindowEnd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00544</field>
+    <field name="url">ospi__lld_8h_source.html#l00562</field>
     <field name="keywords"></field>
     <field name="text">int32_t rxLowSearchStart</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00545</field>
+    <field name="url">ospi__lld_8h_source.html#l00563</field>
     <field name="keywords"></field>
     <field name="text">int32_t rxLowSearchEnd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00546</field>
+    <field name="url">ospi__lld_8h_source.html#l00564</field>
     <field name="keywords"></field>
     <field name="text">int32_t rxHighSearchStart</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00547</field>
+    <field name="url">ospi__lld_8h_source.html#l00565</field>
     <field name="keywords"></field>
     <field name="text">int32_t rxHighSearchEnd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00548</field>
+    <field name="url">ospi__lld_8h_source.html#l00566</field>
     <field name="keywords"></field>
     <field name="text">int32_t txLowSearchStart</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00549</field>
+    <field name="url">ospi__lld_8h_source.html#l00567</field>
     <field name="keywords"></field>
     <field name="text">int32_t txLowSearchEnd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00550</field>
+    <field name="url">ospi__lld_8h_source.html#l00568</field>
     <field name="keywords"></field>
     <field name="text">int32_t txHighSearchStart</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00551</field>
+    <field name="url">ospi__lld_8h_source.html#l00569</field>
     <field name="keywords"></field>
     <field name="text">int32_t txHighSearchEnd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00552</field>
+    <field name="url">ospi__lld_8h_source.html#l00570</field>
     <field name="keywords"></field>
     <field name="text">int32_t txDLLSearchOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00553</field>
+    <field name="url">ospi__lld_8h_source.html#l00571</field>
     <field name="keywords"></field>
     <field name="text">uint32_t rxTxDLLSearchStep</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00554</field>
+    <field name="url">ospi__lld_8h_source.html#l00572</field>
     <field name="keywords"></field>
     <field name="text">uint32_t rdDelayMin</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00555</field>
+    <field name="url">ospi__lld_8h_source.html#l00573</field>
     <field name="keywords"></field>
     <field name="text">uint32_t rdDelayMax OSPI_PhyWindowParams</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00566</field>
+    <field name="url">ospi__lld_8h_source.html#l00584</field>
     <field name="keywords"></field>
     <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00568</field>
+    <field name="url">ospi__lld_8h_source.html#l00586</field>
     <field name="keywords"></field>
     <field name="text">uint32_t phaseDelayElement</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00569</field>
+    <field name="url">ospi__lld_8h_source.html#l00587</field>
     <field name="keywords"></field>
     <field name="text">uint32_t phyControlMode</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00570</field>
+    <field name="url">ospi__lld_8h_source.html#l00588</field>
     <field name="keywords"></field>
     <field name="text">uint32_t dllLockMode</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00571</field>
+    <field name="url">ospi__lld_8h_source.html#l00589</field>
     <field name="keywords"></field>
     <field name="text">OSPI_PhyWindowParams tuningWindowParams OSPI_PhyConfiguration</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00577</field>
-    <field name="keywords"></field>
-    <field name="text"></field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00579</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t dataBaseAddr</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00581</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t moduleId</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00583</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t clkId</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00585</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t inputClkFreq</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00591</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t intrNum</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00593</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t intrEnable</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00595</field>
     <field name="keywords"></field>
-    <field name="text">uint8_t intrPriority</field>
+    <field name="text"></field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00597</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t dmaEnable</field>
+    <field name="text">uint32_t dataBaseAddr</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00599</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t phyEnable</field>
+    <field name="text">uint32_t moduleId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00601</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t dacEnable</field>
+    <field name="text">uint32_t clkId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00603</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t frmFmt</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00605</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t devDelays</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00607</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t chipSelect</field>
+    <field name="text">uint32_t inputClkFreq</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00609</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t decChipSelect</field>
+    <field name="text">uint32_t intrNum</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00611</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t baudRateDiv</field>
+    <field name="text">uint32_t intrEnable</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00613</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t validateOtp</field>
+    <field name="text">uint8_t intrPriority</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00615</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_AddrRegion dmaRestrictedRegions</field>
+    <field name="text">uint32_t dmaEnable</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00617</field>
+    <field name="keywords"></field>
+    <field name="text">uint32_t phyEnable</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00619</field>
+    <field name="keywords"></field>
+    <field name="text">uint32_t dacEnable</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00621</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_DmaHandle ospiDmaHandle</field>
+    <field name="text">uint32_t frmFmt</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00623</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_DmaChConfig ospiDmaChConfig</field>
+    <field name="text">uint32_t devDelays</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00625</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_PhyConfiguration phyConfiguration</field>
+    <field name="text">uint32_t chipSelect</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00627</field>
     <field name="keywords"></field>
-    <field name="text">OSPILLD_InitObject OSPILLD_InitHandle</field>
+    <field name="text">uint32_t decChipSelect</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00632</field>
+    <field name="url">ospi__lld_8h_source.html#l00629</field>
     <field name="keywords"></field>
-    <field name="text"></field>
+    <field name="text">uint32_t baudRateDiv</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00637</field>
+    <field name="url">ospi__lld_8h_source.html#l00631</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t baseAddr</field>
+    <field name="text">uint32_t validateOtp</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00633</field>
+    <field name="keywords"></field>
+    <field name="text">OSPI_AddrRegion dmaRestrictedRegions</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00639</field>
+    <field name="keywords"></field>
+    <field name="text">OSPI_DmaHandle ospiDmaHandle</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00641</field>
+    <field name="keywords"></field>
+    <field name="text">OSPI_DmaChConfig ospiDmaChConfig</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00643</field>
     <field name="keywords"></field>
+    <field name="text">OSPI_PhyConfiguration phyConfiguration</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00645</field>
+    <field name="keywords"></field>
+    <field name="text">OSPILLD_InitObject OSPILLD_InitHandle</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00650</field>
+    <field name="keywords"></field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00655</field>
+    <field name="keywords"></field>
+    <field name="text">uint32_t baseAddr</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00661</field>
+    <field name="keywords"></field>
     <field name="text">OSPI_Params openParams</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00644</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t transferMode</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00646</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t protocol</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00653</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t isDtr</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00656</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t rdDummyCycles</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00658</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t wrDummyCycles</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00660</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t cmdDummyCycles</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00662</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t rdDataCapDelay</field>
+    <field name="text">uint32_t transferMode</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00664</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t phyRdDataCapDelay</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00666</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t numAddrBytes</field>
+    <field name="text">uint32_t protocol</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00671</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t cmdExtType</field>
+    <field name="text">uint32_t isDtr</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00674</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t phyEnableSuccess</field>
+    <field name="text">uint32_t rdDummyCycles</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00677</field>
+    <field name="url">ospi__lld_8h_source.html#l00676</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_Transaction currTrans</field>
+    <field name="text">uint32_t wrDummyCycles</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00678</field>
+    <field name="keywords"></field>
+    <field name="text">uint32_t cmdDummyCycles</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00680</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_Transaction trans</field>
+    <field name="text">uint32_t rdDataCapDelay</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00683</field>
+    <field name="url">ospi__lld_8h_source.html#l00682</field>
     <field name="keywords"></field>
-    <field name="text">OSPILLD_InitHandle hOspiInit</field>
+    <field name="text">uint32_t phyRdDataCapDelay</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00684</field>
+    <field name="keywords"></field>
+    <field name="text">uint32_t numAddrBytes</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00689</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t state</field>
+    <field name="text">uint32_t cmdExtType</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00691</field>
+    <field name="url">ospi__lld_8h_source.html#l00692</field>
     <field name="keywords"></field>
-    <field name="text">args</field>
+    <field name="text">uint32_t phyEnableSuccess</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00694</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_Clock_getTicks Clock_getTicks</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00696</field>
-    <field name="keywords"></field>
-    <field name="text">OSPI_Clock_usecToTicks Clock_usecToTicks</field>
+    <field name="text">uint32_t deviceType</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l00698</field>
     <field name="keywords"></field>
+    <field name="text">OSPI_Transaction currTrans</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00701</field>
+    <field name="keywords"></field>
+    <field name="text">OSPI_Transaction trans</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00704</field>
+    <field name="keywords"></field>
+    <field name="text">OSPILLD_InitHandle hOspiInit</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00710</field>
+    <field name="keywords"></field>
+    <field name="text">uint32_t state</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00712</field>
+    <field name="keywords"></field>
+    <field name="text">args</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00715</field>
+    <field name="keywords"></field>
+    <field name="text">OSPI_Clock_getTicks Clock_getTicks</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00717</field>
+    <field name="keywords"></field>
+    <field name="text">OSPI_Clock_usecToTicks Clock_usecToTicks</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l00719</field>
+    <field name="keywords"></field>
     <field name="text">OSPI_Clock_usec Clock_usleep</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00700</field>
+    <field name="url">ospi__lld_8h_source.html#l00721</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_InterruptCallback interruptCallback</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00702</field>
+    <field name="url">ospi__lld_8h_source.html#l00723</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_dma_readCompleteCallback readCompleteCallback</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00705</field>
+    <field name="url">ospi__lld_8h_source.html#l00726</field>
     <field name="keywords"></field>
     <field name="text">OSPILLD_Object OSPILLD_Handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00728</field>
+    <field name="url">ospi__lld_8h_source.html#l00749</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_init OSPILLD_Handle hOspi</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00743</field>
+    <field name="url">ospi__lld_8h_source.html#l00764</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_initDma OSPILLD_Handle hOspi</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00754</field>
+    <field name="url">ospi__lld_8h_source.html#l00775</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_deInit OSPILLD_Handle hOspi</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00765</field>
+    <field name="url">ospi__lld_8h_source.html#l00786</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_deInitDma OSPILLD_Handle hOspi</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00793</field>
+    <field name="url">ospi__lld_8h_source.html#l00814</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_readDirect OSPILLD_Handle handle OSPI_Transaction trans</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00806</field>
+    <field name="url">ospi__lld_8h_source.html#l00827</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_readDirectDma OSPILLD_Handle handle OSPI_Transaction trans</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00819</field>
+    <field name="url">ospi__lld_8h_source.html#l00840</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_readIndirect OSPILLD_Handle handle OSPI_Transaction trans</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00832</field>
+    <field name="url">ospi__lld_8h_source.html#l00853</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_writeDirect OSPILLD_Handle handle OSPI_Transaction trans</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00842</field>
+    <field name="url">ospi__lld_8h_source.html#l00863</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_writeDirectDma OSPILLD_Handle handle OSPI_Transaction trans</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00855</field>
+    <field name="url">ospi__lld_8h_source.html#l00876</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_writeIndirect OSPILLD_Handle handle OSPI_Transaction trans</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00869</field>
+    <field name="url">ospi__lld_8h_source.html#l00890</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_readCmd OSPILLD_Handle handle OSPI_ReadCmdParams rdParams</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00882</field>
+    <field name="url">ospi__lld_8h_source.html#l00903</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_writeCmd OSPILLD_Handle handle OSPI_WriteCmdParams wrParams</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00901</field>
+    <field name="url">ospi__lld_8h_source.html#l00922</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_isr args</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00908</field>
+    <field name="url">ospi__lld_8h_source.html#l00929</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_readCompleteCallback args</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00928</field>
+    <field name="url">ospi__lld_8h_source.html#l00949</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_Transaction_init OSPI_Transaction trans</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00937</field>
+    <field name="url">ospi__lld_8h_source.html#l00958</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_readCmdParams_init OSPI_ReadCmdParams rdParams</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00948</field>
+    <field name="url">ospi__lld_8h_source.html#l00969</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_writeCmdParams_init OSPI_WriteCmdParams wrParams</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00968</field>
+    <field name="url">ospi__lld_8h_source.html#l00989</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_lld_getInputClk OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00979</field>
+    <field name="url">ospi__lld_8h_source.html#l01000</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_lld_isDacEnable OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l00990</field>
+    <field name="url">ospi__lld_8h_source.html#l01011</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_lld_isDmaEnable OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01001</field>
+    <field name="url">ospi__lld_8h_source.html#l01022</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_lld_isIntrEnable OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01012</field>
+    <field name="url">ospi__lld_8h_source.html#l01033</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_lld_isPhyEnable OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01023</field>
+    <field name="url">ospi__lld_8h_source.html#l01044</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_enableDDR OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01034</field>
+    <field name="url">ospi__lld_8h_source.html#l01055</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_enableSDR OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01045</field>
+    <field name="url">ospi__lld_8h_source.html#l01066</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_enableDdrRdCmds OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01057</field>
+    <field name="url">ospi__lld_8h_source.html#l01078</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_setRdDataCaptureDelay OSPILLD_Handle handle uint32_t rdDataCapDelay</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01068</field>
+    <field name="url">ospi__lld_8h_source.html#l01089</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_setNumAddrBytes OSPILLD_Handle handle uint32_t numAddrBytes</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01080</field>
+    <field name="url">ospi__lld_8h_source.html#l01101</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_setDeviceSize OSPILLD_Handle handle uint32_t pageSize uint32_t blkSize</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01091</field>
+    <field name="url">ospi__lld_8h_source.html#l01112</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_setCmdDummyCycles OSPILLD_Handle handle uint32_t cmdDummyCycles</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01102</field>
+    <field name="url">ospi__lld_8h_source.html#l01123</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_setReadDummyCycles OSPILLD_Handle handle uint32_t dummyCycles</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01113</field>
+    <field name="url">ospi__lld_8h_source.html#l01134</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_setWriteDummyCycles OSPILLD_Handle handle uint32_t dummyCycles</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01124</field>
+    <field name="url">ospi__lld_8h_source.html#l01145</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_setPhyEnableSuccess OSPILLD_Handle handle uint32_t success</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01135</field>
+    <field name="url">ospi__lld_8h_source.html#l01156</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_setModeBits OSPILLD_Handle handle uint32_t modeBits</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01145</field>
+    <field name="url">ospi__lld_8h_source.html#l01166</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_enableModeBitsCmd OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01155</field>
+    <field name="url">ospi__lld_8h_source.html#l01176</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_enableModeBitsRead OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01166</field>
+    <field name="url">ospi__lld_8h_source.html#l01187</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_lld_getPhyEnableSuccess OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01179</field>
+    <field name="url">ospi__lld_8h_source.html#l01199</field>
     <field name="keywords"></field>
-    <field name="text">uint32_t OSPI_lld_getProtocol OSPILLD_Handle handle</field>
+    <field name="text">OSPI_lld_setDeviceType OSPILLD_Handle handle uint32_t deviceType</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01191</field>
+    <field name="url">ospi__lld_8h_source.html#l01210</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_lld_setProtocol OSPILLD_Handle handle uint32_t protocol</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01201</field>
-    <field name="keywords"></field>
-    <field name="text">OSPI_lld_setDualOpCodeMode OSPILLD_Handle handle</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01211</field>
-    <field name="keywords"></field>
-    <field name="text">OSPI_lld_clearDualOpCodeMode OSPILLD_Handle handle</field>
+    <field name="text">uint32_t OSPI_lld_getDeviceType OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l01223</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_lld_setXferOpCodes OSPILLD_Handle handle uint8_t readCmd uint8_t pageProgCmd</field>
+    <field name="text">uint32_t OSPI_lld_getProtocol OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01234</field>
+    <field name="url">ospi__lld_8h_source.html#l01235</field>
     <field name="keywords"></field>
-    <field name="text">OSPI_lld_setCmdExtType OSPILLD_Handle handle uint32_t cmdExtType</field>
+    <field name="text">OSPI_lld_setProtocol OSPILLD_Handle handle uint32_t protocol</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l01245</field>
     <field name="keywords"></field>
-    <field name="text">int32_t OSPI_lld_enableDacMode OSPILLD_Handle handle</field>
+    <field name="text">OSPI_lld_setDualOpCodeMode OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01256</field>
+    <field name="url">ospi__lld_8h_source.html#l01255</field>
     <field name="keywords"></field>
-    <field name="text">int32_t OSPI_lld_disableDacMode OSPILLD_Handle handle</field>
+    <field name="text">OSPI_lld_clearDualOpCodeMode OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
     <field name="url">ospi__lld_8h_source.html#l01267</field>
     <field name="keywords"></field>
+    <field name="text">OSPI_lld_setXferOpCodes OSPILLD_Handle handle uint8_t readCmd uint8_t pageProgCmd</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l01278</field>
+    <field name="keywords"></field>
+    <field name="text">OSPI_lld_setCmdExtType OSPILLD_Handle handle uint32_t cmdExtType</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l01289</field>
+    <field name="keywords"></field>
+    <field name="text">int32_t OSPI_lld_enableDacMode OSPILLD_Handle handle</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l01300</field>
+    <field name="keywords"></field>
+    <field name="text">int32_t OSPI_lld_disableDacMode OSPILLD_Handle handle</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">ospi_lld.h</field>
+    <field name="url">ospi__lld_8h_source.html#l01311</field>
+    <field name="keywords"></field>
     <field name="text">uint32_t OSPI_lld_getFlashDataBaseAddr OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01291</field>
+    <field name="url">ospi__lld_8h_source.html#l01335</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_phyTuneDDR OSPILLD_Handle handle uint32_t flashOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01304</field>
+    <field name="url">ospi__lld_8h_source.html#l01348</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_phyTuneSDR OSPILLD_Handle handle uint32_t flashOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01319</field>
+    <field name="url">ospi__lld_8h_source.html#l01363</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_phyTuneGrapher OSPILLD_Handle handle uint32_t flashOffset uint8_t arrays</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01328</field>
+    <field name="url">ospi__lld_8h_source.html#l01372</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_phyGetTuningData uint32_t tuningData uint32_t tuningDataSize</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01339</field>
+    <field name="url">ospi__lld_8h_source.html#l01383</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_phyReadAttackVector OSPILLD_Handle handle uint32_t offset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01350</field>
+    <field name="url">ospi__lld_8h_source.html#l01394</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_enablePhy OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01361</field>
+    <field name="url">ospi__lld_8h_source.html#l01405</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_disablePhy OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01372</field>
+    <field name="url">ospi__lld_8h_source.html#l01416</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_enablePhyPipeline OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01383</field>
+    <field name="url">ospi__lld_8h_source.html#l01427</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_disablePhyPipeline OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01406</field>
+    <field name="url">ospi__lld_8h_source.html#l01450</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_norFlashInit1s1s1s OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01420</field>
+    <field name="url">ospi__lld_8h_source.html#l01464</field>
     <field name="keywords"></field>
     <field name="text">OSPI_lld_norFlashSetCmds uint8_t rdCmd uint8_t wrCmd uint8_t eraseCmd</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01434</field>
+    <field name="url">ospi__lld_8h_source.html#l01478</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_norFlashReadId OSPILLD_Handle handle uint32_t manufacturerId uint32_t deviceId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01448</field>
+    <field name="url">ospi__lld_8h_source.html#l01492</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_norFlashWrite OSPILLD_Handle handle uint32_t offset uint8_t buf uint32_t len</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01462</field>
+    <field name="url">ospi__lld_8h_source.html#l01506</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_norFlashRead OSPILLD_Handle handle uint32_t offset uint8_t buf uint32_t len</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01476</field>
+    <field name="url">ospi__lld_8h_source.html#l01520</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_norFlashReadIndirect OSPILLD_Handle handle uint32_t offset uint8_t buf uint32_t len</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01490</field>
+    <field name="url">ospi__lld_8h_source.html#l01534</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_norFlashReadSfdp OSPILLD_Handle handle uint32_t offset uint8_t buf uint32_t len</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01502</field>
+    <field name="url">ospi__lld_8h_source.html#l01546</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_norFlashErase OSPILLD_Handle handle uint32_t address</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01514</field>
+    <field name="url">ospi__lld_8h_source.html#l01558</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_configResetPin OSPILLD_Handle handle uint32_t config</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01526</field>
+    <field name="url">ospi__lld_8h_source.html#l01570</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_configBaudrate OSPILLD_Handle handle uint32_t baud</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01538</field>
+    <field name="url">ospi__lld_8h_source.html#l01582</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_readBaudRateDivFromReg OSPILLD_Handle handle uint32_t baudDiv</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01550</field>
+    <field name="url">ospi__lld_8h_source.html#l01594</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_getBaudRateDivFromObj OSPILLD_Handle handle uint32_t baudDiv</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01562</field>
+    <field name="url">ospi__lld_8h_source.html#l01606</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_setResetPinStatus OSPILLD_Handle hOspi uint32_t pinStatus</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01573</field>
+    <field name="url">ospi__lld_8h_source.html#l01617</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_dmaOpen OSPILLD_Handle hOspi</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01584</field>
+    <field name="url">ospi__lld_8h_source.html#l01628</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_dmaClose OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01599</field>
+    <field name="url">ospi__lld_8h_source.html#l01643</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_dmaCopy OSPILLD_Handle handle dst src uint32_t length uint32_t timeout</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01617</field>
+    <field name="url">ospi__lld_8h_source.html#l01661</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_dmaIndirectCopy OSPILLD_Handle handle dst src uint32_t length uint32_t timeout uint32_t isWrite</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01628</field>
+    <field name="url">ospi__lld_8h_source.html#l01672</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_isDmaInterruptEnabled OSPILLD_Handle handle</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01641</field>
+    <field name="url">ospi__lld_8h_source.html#l01685</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_phyValidateTuningPoint OSPILLD_Handle hOspi uint32_t flashOffset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01653</field>
+    <field name="url">ospi__lld_8h_source.html#l01697</field>
     <field name="keywords"></field>
     <field name="text">uint32_t OSPI_lld_isValidateOtpEnable OSPILLD_Handle hOspi</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01666</field>
+    <field name="url">ospi__lld_8h_source.html#l01710</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_setFrequency OSPILLD_Handle hOspi uint64_t inputClkFreq</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01680</field>
+    <field name="url">ospi__lld_8h_source.html#l01724</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_setDelays OSPILLD_Handle hOspi uint32_t inputClkFreq</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01694</field>
+    <field name="url">ospi__lld_8h_source.html#l01738</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_setBaudRateDiv OSPILLD_Handle hOspi uint32_t baudRateDiv</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01705</field>
+    <field name="url">ospi__lld_8h_source.html#l01749</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_disableDdrRdCmds OSPILLD_Handle hOspi</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">ospi_lld.h</field>
-    <field name="url">ospi__lld_8h_source.html#l01719</field>
+    <field name="url">ospi__lld_8h_source.html#l01763</field>
     <field name="keywords"></field>
     <field name="text">int32_t OSPI_lld_set1sProtocol OSPILLD_Handle hOspi</field>
   </doc>
@@ -107936,42 +107999,56 @@
   <doc>
     <field name="type">source</field>
     <field name="name">soc.h</field>
-    <field name="url">soc_8h_source.html#l00697</field>
+    <field name="url">soc_8h_source.html#l00693</field>
+    <field name="keywords"></field>
+    <field name="text">SOC_setResetCPSWBit</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">soc.h</field>
+    <field name="url">soc_8h_source.html#l00698</field>
+    <field name="keywords"></field>
+    <field name="text">SOC_clearResetCPSWBit</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">soc.h</field>
+    <field name="url">soc_8h_source.html#l00707</field>
     <field name="keywords"></field>
     <field name="text">uint64_t SOC_virtToPhy virtAddr</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc.h</field>
-    <field name="url">soc_8h_source.html#l00706</field>
+    <field name="url">soc_8h_source.html#l00716</field>
     <field name="keywords"></field>
     <field name="text">SOC_phyToVirt uint64_t phyAddr</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc.h</field>
-    <field name="url">soc_8h_source.html#l00713</field>
+    <field name="url">soc_8h_source.html#l00723</field>
     <field name="keywords"></field>
     <field name="text">uint32_t SOC_getFlashDataBaseAddr</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc.h</field>
-    <field name="url">soc_8h_source.html#l00720</field>
+    <field name="url">soc_8h_source.html#l00730</field>
     <field name="keywords"></field>
     <field name="text">SOC_sendSoftwareInterrupt uint16_t coreId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc.h</field>
-    <field name="url">soc_8h_source.html#l00725</field>
+    <field name="url">soc_8h_source.html#l00735</field>
     <field name="keywords"></field>
     <field name="text">SOC_enableVpp</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc.h</field>
-    <field name="url">soc_8h_source.html#l00728</field>
+    <field name="url">soc_8h_source.html#l00738</field>
     <field name="keywords"></field>
     <field name="text">int32_t UART_IsBaseAddrValid uint32_t baseAddr int32_t status int32_t baseAddr CSL_UART0_U_BASE baseAddr CSL_UART1_U_BASE baseAddr CSL_UART2_U_BASE baseAddr CSL_UART3_U_BASE baseAddr CSL_UART4_U_BASE baseAddr CSL_UART5_U_BASE status status</field>
   </doc>
@@ -109140,175 +109217,189 @@
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00747</field>
+    <field name="url">soc__rcm_8h_source.html#l00742</field>
     <field name="keywords"></field>
-    <field name="text">SOC_RcmResetCause SOC_rcmGetResetCause SOC_Rcmr5fssNum r5fssNum</field>
+    <field name="text">SOC_rcmSetCPSWResetBit</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">soc_rcm.h</field>
+    <field name="url">soc__rcm_8h_source.html#l00749</field>
+    <field name="keywords"></field>
+    <field name="text">SOC_rcmClearCPSWResetBit</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
     <field name="url">soc__rcm_8h_source.html#l00761</field>
     <field name="keywords"></field>
+    <field name="text">SOC_RcmResetCause SOC_rcmGetResetCause SOC_Rcmr5fssNum r5fssNum</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">soc_rcm.h</field>
+    <field name="url">soc__rcm_8h_source.html#l00775</field>
+    <field name="keywords"></field>
     <field name="text">int32_t SOC_rcmEnablePeripheralClock SOC_RcmPeripheralId periphId uint32_t enable</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00772</field>
-    <field name="keywords"></field>
-    <field name="text">int32_t SOC_rcmSetR5Clock uint32_t r5FreqHz uint32_t sysClkFreqHz uint32_t cpuId</field>
-  </doc>
-  <doc>
-    <field name="type">source</field>
-    <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00780</field>
-    <field name="keywords"></field>
-    <field name="text">uint32_t SOC_rcmGetR5Clock uint32_t cpuId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
     <field name="url">soc__rcm_8h_source.html#l00786</field>
     <field name="keywords"></field>
+    <field name="text">int32_t SOC_rcmSetR5Clock uint32_t r5FreqHz uint32_t sysClkFreqHz uint32_t cpuId</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">soc_rcm.h</field>
+    <field name="url">soc__rcm_8h_source.html#l00794</field>
+    <field name="keywords"></field>
+    <field name="text">uint32_t SOC_rcmGetR5Clock uint32_t cpuId</field>
+  </doc>
+  <doc>
+    <field name="type">source</field>
+    <field name="name">soc_rcm.h</field>
+    <field name="url">soc__rcm_8h_source.html#l00800</field>
+    <field name="keywords"></field>
     <field name="text">SOC_rcmR5ConfigLockStep uint32_t cpuId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00792</field>
+    <field name="url">soc__rcm_8h_source.html#l00806</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmR5ConfigDualCore uint32_t cpuId SOC_rcmSetR5ClockSource uint32_t r5ClkSrc</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00802</field>
+    <field name="url">soc__rcm_8h_source.html#l00816</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmR5SS0TriggerReset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00808</field>
+    <field name="url">soc__rcm_8h_source.html#l00822</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmCoreR5FUnhalt uint32_t cpuId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00814</field>
+    <field name="url">soc__rcm_8h_source.html#l00828</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmStartMemInitTCMA uint32_t cpuId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00820</field>
+    <field name="url">soc__rcm_8h_source.html#l00834</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmWaitMemInitTCMA uint32_t cpuId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00826</field>
+    <field name="url">soc__rcm_8h_source.html#l00840</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmStartMemInitTCMB uint32_t cpuId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00832</field>
+    <field name="url">soc__rcm_8h_source.html#l00846</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmWaitMemInitTCMB uint32_t cpuId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00837</field>
+    <field name="url">soc__rcm_8h_source.html#l00851</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmMemInitMailboxMemory</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00841</field>
+    <field name="url">soc__rcm_8h_source.html#l00855</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmMemInitL2Memory</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00845</field>
+    <field name="url">soc__rcm_8h_source.html#l00859</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmR5SS0PowerOnReset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00850</field>
+    <field name="url">soc__rcm_8h_source.html#l00864</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmR5SS1TriggerReset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00855</field>
+    <field name="url">soc__rcm_8h_source.html#l00869</field>
     <field name="keywords"></field>
     <field name="text">SOC_rcmR5SS1PowerOnReset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00864</field>
+    <field name="url">soc__rcm_8h_source.html#l00878</field>
     <field name="keywords"></field>
     <field name="text">uint32_t SOC_rcmIsR5FInLockStepMode uint32_t r5fClusterGroupId</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00869</field>
+    <field name="url">soc__rcm_8h_source.html#l00883</field>
     <field name="keywords"></field>
     <field name="text">SOC_generateSwWarmReset</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00877</field>
+    <field name="url">soc__rcm_8h_source.html#l00891</field>
     <field name="keywords"></field>
     <field name="text">SOC_configureWarmResetSource uint32_t source</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00884</field>
+    <field name="url">soc__rcm_8h_source.html#l00898</field>
     <field name="keywords"></field>
     <field name="text">SOC_WarmResetCause SOC_getWarmResetCause</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00889</field>
+    <field name="url">soc__rcm_8h_source.html#l00903</field>
     <field name="keywords"></field>
     <field name="text">SOC_clearWarmResetCause</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00896</field>
+    <field name="url">soc__rcm_8h_source.html#l00910</field>
     <field name="keywords"></field>
     <field name="text">SOC_configureWarmResetOutputDelay uint16_t opDelayValue</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00903</field>
+    <field name="url">soc__rcm_8h_source.html#l00917</field>
     <field name="keywords"></field>
     <field name="text">SOC_configureWarmResetInputRiseDelay uint16_t inpRiseDelayValue</field>
   </doc>
   <doc>
     <field name="type">source</field>
     <field name="name">soc_rcm.h</field>
-    <field name="url">soc__rcm_8h_source.html#l00910</field>
+    <field name="url">soc__rcm_8h_source.html#l00924</field>
     <field name="keywords"></field>
     <field name="text">SOC_configureWarmResetInputFallDelay uint16_t inpFallDelayValue</field>
   </doc>
@@ -169632,6 +169723,22 @@
   </doc>
   <doc>
     <field name="type">function</field>
+    <field name="name">OSPI_setDeviceType</field>
+    <field name="args">(OSPI_Handle handle, uint32_t deviceType)</field>
+    <field name="url">group__DRV__OSPI__MODULE.html#ga4f326f395a0870a7f68bb9390fa7f3a9</field>
+    <field name="keywords">OSPI_setDeviceType OSPI_setDeviceType</field>
+    <field name="text">This function sets the deviceType field in OSPI_Object Has to be called from the flash/ram driver during open This function sets the deviceType field in OSPI_Object Has to be called from the flash/ram driver during open OSPI controller has been opened using OSPI_open() handle An OSPI_Handle returned from an OSPI_open() deviceType Type of memory device connected Refer OSPI_DeviceType</field>
+  </doc>
+  <doc>
+    <field name="type">function</field>
+    <field name="name">OSPI_getDeviceType</field>
+    <field name="args">(OSPI_Handle handle)</field>
+    <field name="url">group__DRV__OSPI__MODULE.html#gae8a0315f4883c7da51d6efc5c6b4d292</field>
+    <field name="keywords">OSPI_getDeviceType OSPI_getDeviceType</field>
+    <field name="text">This function fetches the deviceType field in OSPI_Object This function fetches the deviceType field in OSPI_Object OSPI controller has been opened using OSPI_open() handle An OSPI_Handle returned from an OSPI_open() Type of memory device connected Refer OSPI_DeviceType</field>
+  </doc>
+  <doc>
+    <field name="type">function</field>
     <field name="name">OSPI_cmdModeBitSet</field>
     <field name="args">(OSPI_Handle handle, uint32_t enable)</field>
     <field name="url">group__DRV__OSPI__MODULE.html#ga1fd1161bd5604bf6f1d407939482c955</field>
@@ -170224,6 +170331,13 @@
   </doc>
   <doc>
     <field name="type">define</field>
+    <field name="name">OSPI_CMD_ZERO_OPCODE</field>
+    <field name="url">group__DRV__OSPI__LLD__MODULE.html#ga4696043da6999bc4280f908dfd1d6566</field>
+    <field name="keywords">OSPI_CMD_ZERO_OPCODE OSPI_CMD_ZERO_OPCODE</field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">define</field>
     <field name="name">OSPI_CMD_INVALID_DUMMY</field>
     <field name="url">group__DRV__OSPI__LLD__MODULE.html#gaa8bac9ef393d38a227ade00fdac952a5</field>
     <field name="keywords">OSPI_CMD_INVALID_DUMMY OSPI_CMD_INVALID_DUMMY</field>
@@ -170255,6 +170369,13 @@
     <field name="name">OSPI_CMD_EXT_TYPE_NONE</field>
     <field name="url">group__DRV__OSPI__LLD__MODULE.html#ga61928eb243bab120533b9f9a0395dd7b</field>
     <field name="keywords">OSPI_CMD_EXT_TYPE_NONE OSPI_CMD_EXT_TYPE_NONE</field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">define</field>
+    <field name="name">OSPI_CMD_EXT_TYPE_ZERO</field>
+    <field name="url">group__DRV__OSPI__LLD__MODULE.html#gad13e2a187caa3ac217de2aac92a46149</field>
+    <field name="keywords">OSPI_CMD_EXT_TYPE_ZERO OSPI_CMD_EXT_TYPE_ZERO</field>
     <field name="text"></field>
   </doc>
   <doc>
@@ -170545,6 +170666,20 @@
     <field name="name">OSPI_FLASH_ATTACK_VECTOR_SIZE</field>
     <field name="url">ospi__lld_8h.html#a320be7a1cb84af1866cdc8c879c469ce</field>
     <field name="keywords">OSPI_FLASH_ATTACK_VECTOR_SIZE</field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">define</field>
+    <field name="name">OSPI_DEVICE_TYPE_FLASH</field>
+    <field name="url">ospi__lld_8h.html#a7f56d4b097a4e3b71a38aa24185bf2fc</field>
+    <field name="keywords">OSPI_DEVICE_TYPE_FLASH</field>
+    <field name="text"></field>
+  </doc>
+  <doc>
+    <field name="type">define</field>
+    <field name="name">OSPI_DEVICE_TYPE_PSRAM</field>
+    <field name="url">ospi__lld_8h.html#aa3a6c8126d4e2032676541c37eef8ef9</field>
+    <field name="keywords">OSPI_DEVICE_TYPE_PSRAM</field>
     <field name="text"></field>
   </doc>
   <doc>
@@ -170840,6 +170975,22 @@
     <field name="url">group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga524ac252821b7724dad54a843145a2e7</field>
     <field name="keywords">OSPI_lld_getPhyEnableSuccess OSPI_lld_getPhyEnableSuccess</field>
     <field name="text">This function fetches the phyEnableSuccess field in OSPILLD_Object This function fetches the phyEnableSuccess field in OSPILLD_Object OSPI controller has been opened using OSPI_open() handle An OSPILLD_Handle returned from an OSPI_open() 1 if phyEnable was successful 0 otherwise</field>
+  </doc>
+  <doc>
+    <field name="type">function</field>
+    <field name="name">OSPI_lld_setDeviceType</field>
+    <field name="args">(OSPILLD_Handle handle, uint32_t deviceType)</field>
+    <field name="url">group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga505be0a7583d19d2721aadea215967fc</field>
+    <field name="keywords">OSPI_lld_setDeviceType OSPI_lld_setDeviceType</field>
+    <field name="text">This function sets the deviceType field in OSPILLD_Object Has to be called from the flash/ram driver during open This function sets the deviceType field in OSPILLD_Object Has to be called from the flash/ram driver during open OSPI controller has been opened using OSPI_open() handle An OSPILLD_Handle returned from an OSPI_open() deviceType Type of memory device connected Refer OSPI_DeviceType</field>
+  </doc>
+  <doc>
+    <field name="type">function</field>
+    <field name="name">OSPI_lld_getDeviceType</field>
+    <field name="args">(OSPILLD_Handle handle)</field>
+    <field name="url">group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#gae28624c78a680fa5f319dd15a1d4aa24</field>
+    <field name="keywords">OSPI_lld_getDeviceType OSPI_lld_getDeviceType</field>
+    <field name="text">This function fetches the deviceType field in OSPILLD_Object This function fetches the deviceType field in OSPILLD_Object OSPI controller has been opened using OSPI_open() handle An OSPILLD_Handle returned from an OSPI_open() Type of memory device connected Refer OSPI_DeviceType</field>
   </doc>
   <doc>
     <field name="type">function</field>
@@ -200285,6 +200436,22 @@
   </doc>
   <doc>
     <field name="type">function</field>
+    <field name="name">SOC_setResetCPSWBit</field>
+    <field name="args">()</field>
+    <field name="url">group__DRV__SOC__MODULE.html#ga6b18d9ae7fcfa9084f57621a087c650d</field>
+    <field name="keywords">SOC_setResetCPSWBit SOC_setResetCPSWBit</field>
+    <field name="text">Setting CPSW hard reset Bit Setting CPSW hard reset Bit</field>
+  </doc>
+  <doc>
+    <field name="type">function</field>
+    <field name="name">SOC_clearResetCPSWBit</field>
+    <field name="args">()</field>
+    <field name="url">group__DRV__SOC__MODULE.html#ga5e5e352414910b246fb98d654bf86e76</field>
+    <field name="keywords">SOC_clearResetCPSWBit SOC_clearResetCPSWBit</field>
+    <field name="text">Clearing CPSW hard reset bit Clearing CPSW hard reset bit</field>
+  </doc>
+  <doc>
+    <field name="type">function</field>
     <field name="name">SOC_virtToPhy</field>
     <field name="args">(void *virtAddr)</field>
     <field name="url">group__DRV__SOC__MODULE.html#ga9a3dd12ed6ec3bce4b786744c5cb134d</field>
@@ -201405,6 +201572,22 @@
     <field name="url">group__DRV__SOC__RCM__MODULE.html#ga08cdd8c1e06346ff8b94a4c1b052976a</field>
     <field name="keywords">SOC_rcmSetPeripheralClock SOC_rcmSetPeripheralClock</field>
     <field name="text">Set module clock IP clock configuration Set module clock IP clock configuration periphId in Peripheral ID clkSource in Clock source freqHz in Frequency SystemP_SUCCESS Module clock is set SystemP_FAILURE Module clock could not be set</field>
+  </doc>
+  <doc>
+    <field name="type">function</field>
+    <field name="name">SOC_rcmSetCPSWResetBit</field>
+    <field name="args">()</field>
+    <field name="url">group__DRV__SOC__RCM__MODULE.html#ga491ef53c043b8045f57a26e328bb5f3e</field>
+    <field name="keywords">SOC_rcmSetCPSWResetBit SOC_rcmSetCPSWResetBit</field>
+    <field name="text">Set CPSW hard reset bit Set CPSW hard reset bit</field>
+  </doc>
+  <doc>
+    <field name="type">function</field>
+    <field name="name">SOC_rcmClearCPSWResetBit</field>
+    <field name="args">()</field>
+    <field name="url">group__DRV__SOC__RCM__MODULE.html#ga1f9219e51ce15c3fe1a8c681d00d0f81</field>
+    <field name="keywords">SOC_rcmClearCPSWResetBit SOC_rcmClearCPSWResetBit</field>
+    <field name="text">Clear CPSW hard reset bit Clear CPSW hard reset bit</field>
   </doc>
   <doc>
     <field name="type">function</field>
@@ -236686,6 +236869,13 @@
     <field name="url">structOSPILLD__Object.html#a7b4f4649a48b64ff3157b8a0a2e59020</field>
     <field name="keywords">phyEnableSuccess OSPILLD_Object::phyEnableSuccess OSPILLD_Object</field>
     <field name="text">This has to be set from the flash driver if the PHY tuning completed successfully</field>
+  </doc>
+  <doc>
+    <field name="type">variable</field>
+    <field name="name">OSPILLD_Object::deviceType</field>
+    <field name="url">structOSPILLD__Object.html#a062274890f413b8fbcc203c8db319665</field>
+    <field name="keywords">deviceType OSPILLD_Object::deviceType OSPILLD_Object</field>
+    <field name="text">Type of memory device connected to the OSPI controller Refer OSPI_DeviceType This has to be set from the flash/ram driver during open</field>
   </doc>
   <doc>
     <field name="type">variable</field>

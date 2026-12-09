@@ -1,0 +1,26 @@
+{
+    "ramSize": 8388608,
+    "manufacturer": "ISSI",
+    "type": "PSRAM",
+    "interfaceType": "serial",
+    "deviceId": "0x0C9",
+    "manufacturerId": "0x03",
+    "cmdRd": "0xA0",
+    "cmdWr": "0x20",
+    "cmdReset": "0xFF",
+    "cmdRegRd": "0xC0",
+    "cmdRegWr": "0x60",
+    "dummyClksRd": 9,
+    "dummyClksWr": 9,
+    "dummyClksCmd": 9,
+    "cmdExtType": "ZERO",
+    "resetGpio": true,
+    "pageSize": 1024,
+    "mrConfig": [
+        {
+        "address": "0x00040000",
+        "value": "0x2BF0",
+        "valWidth": "2"
+        }
+    ]
+}

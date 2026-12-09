@@ -98,6 +98,9 @@ typedef struct Ram_Attrs_s {
     uint32_t driverInstance; /**< Underlying peripheral driver instance that is used by the Ram driver, e.g GPMC driver */
     uint32_t ramSize;      /**< Ram size, in bytes */
     uint32_t pageSize;     /**< Ram page/column boundary size, in bytes */
+    uint32_t resetGpioEnable; /**< 1 if RESET# is driven by a SysConfig GPIO */
+    uint32_t resetGpioBase;   /**< Reset GPIO base address */
+    uint32_t resetGpioPin;    /**< Reset GPIO pin number */
 
 } Ram_Attrs;
 

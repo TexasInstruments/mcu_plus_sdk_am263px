@@ -148,6 +148,7 @@ extern "C" {
 *  @{
 */
 #define OSPI_CMD_INVALID_OPCODE  (0xFFU)
+#define OSPI_CMD_ZERO_OPCODE     (0x00U)
 #define OSPI_CMD_INVALID_DUMMY   (0xFFU)
 #define OSPI_CMD_INVALID_ADDR    (0xFFFFFFFFU)
 /** @} */
@@ -163,6 +164,7 @@ extern "C" {
 #define OSPI_CMD_EXT_TYPE_REPEAT  (0x00U)
 #define OSPI_CMD_EXT_TYPE_INVERSE (0x01U)
 #define OSPI_CMD_EXT_TYPE_NONE    (0x02U)
+#define OSPI_CMD_EXT_TYPE_ZERO    (0x04U)
 /** @} */
 
 /**
@@ -371,6 +373,22 @@ extern "C" {
  *  @{
  */
 #define OSPI_FLASH_ATTACK_VECTOR_SIZE       (128U)
+/** @} */
+
+/**
+ *  \anchor OSPI_DeviceType
+ *  \name OSPI Device Type
+ *
+ * Indicates the type of memory device connected to the OSPI controller.
+ * This is used, among other things, to decide whether the PHY tuning
+ * attack vector needs to be written before it is read back (required
+ * for volatile devices like PSRAM, not required for NOR flash where the
+ * attack vector is already present in the flash contents).
+ *
+ *  @{
+ */
+#define OSPI_DEVICE_TYPE_FLASH               ((uint32_t) 0U)
+#define OSPI_DEVICE_TYPE_PSRAM               ((uint32_t) 1U)
 /** @} */
 
 /* ========================================================================== */
@@ -673,6 +691,9 @@ typedef struct
     This variable should be populated from the flash driver using the \ref OSPI_lld_setCmdExtType API */
     uint32_t                phyEnableSuccess;
     /**< This has to be set from the flash driver if the PHY tuning completed successfully */
+    uint32_t                deviceType;
+    /**< Type of memory device connected to the OSPI controller. Refer \ref OSPI_DeviceType.
+    This has to be set from the flash/ram driver during open */
 
     OSPI_Transaction *currTrans;
     /**< Pointer to current transaction struct */
@@ -1164,6 +1185,29 @@ void OSPI_lld_enableModeBitsRead(OSPILLD_Handle handle);
  *  \return 1 if phyEnable was successful, 0 otherwise.
  */
 uint32_t OSPI_lld_getPhyEnableSuccess(OSPILLD_Handle handle);
+
+/**
+ *  \brief  This function sets the deviceType field in \ref OSPILLD_Object. Has to be called
+ *          from the flash/ram driver during open
+ *
+ *  \pre    OSPI controller has been opened using #OSPI_open()
+ *
+ *  \param  handle      An #OSPILLD_Handle returned from an #OSPI_open()
+ *  \param  deviceType  Type of memory device connected. Refer \ref OSPI_DeviceType
+ *
+ */
+void OSPI_lld_setDeviceType(OSPILLD_Handle handle, uint32_t deviceType);
+
+/**
+ *  \brief  This function fetches the deviceType field in \ref OSPILLD_Object.
+ *
+ *  \pre    OSPI controller has been opened using #OSPI_open()
+ *
+ *  \param  handle  An #OSPILLD_Handle returned from an #OSPI_open()
+ *
+ *  \return Type of memory device connected. Refer \ref OSPI_DeviceType
+ */
+uint32_t OSPI_lld_getDeviceType(OSPILLD_Handle handle);
 
 /**
  *  \brief  This function returns the current protocol for which the transfer lines in

@@ -19,6 +19,8 @@ var group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE =
     [ "OSPI_lld_enableModeBitsCmd", "group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga38049e4f78b80117ea928a12ff132079", null ],
     [ "OSPI_lld_enableModeBitsRead", "group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga6c07ae3c3a51c03c69f62c4b445151fb", null ],
     [ "OSPI_lld_getPhyEnableSuccess", "group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga524ac252821b7724dad54a843145a2e7", null ],
+    [ "OSPI_lld_setDeviceType", "group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga505be0a7583d19d2721aadea215967fc", null ],
+    [ "OSPI_lld_getDeviceType", "group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#gae28624c78a680fa5f319dd15a1d4aa24", null ],
     [ "OSPI_lld_getProtocol", "group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga0158b2bd97a60a214810235bc5aac5d3", null ],
     [ "OSPI_lld_setProtocol", "group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga6e69e880718ec9dc623e9a170cb5a795", null ],
     [ "OSPI_lld_setDualOpCodeMode", "group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga879c2dbf35ef2a9d029cccbd14a33093", null ],

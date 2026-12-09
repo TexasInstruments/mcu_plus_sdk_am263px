@@ -1,5 +1,15 @@
 var NAVTREEINDEX60 =
 {
+"group__xtimer.html#ga56800a5282c87ea92285fc9dae932045":[18,12,7,6],
+"group__xtimer.html#ga6499845dd630ec4b8fa6481fd5ececaf":[18,12,7,4],
+"group__xtimer.html#ga66b800b2d510e43140cfdc09ce6fbd2a":[18,12,7,13],
+"group__xtimer.html#ga77103a3b5061fabe426484673e966ed5":[18,12,7,16],
+"group__xtimer.html#ga773bfd9aa45ad5e1ff7544db00ff9fc8":[18,12,7,9],
+"group__xtimer.html#ga86ddbf3949826e5ec36dd1bd16b1ec6a":[18,12,7,14],
+"group__xtimer.html#ga90b57457df52a746ee968b4f34bd3760":[18,12,7,12],
+"group__xtimer.html#ga91ea8075e67d5caefd0334d0ddc8f654":[18,12,7,7],
+"group__xtimer.html#ga95b729f9d14f8c5431bed67152f4a5b8":[18,12,7,8],
+"group__xtimer.html#gaaf4c980ee38ac1113f0e217d61fdc18e":[18,12,7,1],
 "group__xtimer.html#gabc716d68e28b749deb531c1a4bd49742":[18,12,7,3],
 "group__xtimer.html#gad69eb8f53037632c4cdefb4ba1c19e3b":[18,12,7,17],
 "group__xtimer.html#gae4233d0f78b7d372c7802ef76ad4784a":[18,12,7,15],
@@ -239,15 +249,5 @@ var NAVTREEINDEX60 =
 "structCANFD__OpenParams.html#a11f6be3368d8a69262ec4ffe5d9c0b0b":[18,7,2,14,10],
 "structCANFD__OpenParams.html#a1e08ee7fb8d56817d2f761a8e6e01d44":[18,7,2,14,23],
 "structCANFD__OpenParams.html#a1f87c17632ff5a5b383a4692f2444a83":[18,7,2,14,9],
-"structCANFD__OpenParams.html#a25b6bfd6771e972b0c8f283bd5898461":[18,7,2,14,4],
-"structCANFD__OpenParams.html#a29deb6f83af1bc14236fdd6d472686b2":[18,7,2,14,21],
-"structCANFD__OpenParams.html#a31dab67e9194590591ca61a14d977dbb":[18,7,2,14,6],
-"structCANFD__OpenParams.html#a3b579e92204b6466211f708820957731":[18,7,2,14,24],
-"structCANFD__OpenParams.html#a3e90b47db78961da85931a0ce202ccaa":[18,7,2,14,20],
-"structCANFD__OpenParams.html#a3f9a2109448e569472e07c2351b251d2":[18,7,2,14,13],
-"structCANFD__OpenParams.html#a4573ffda4ec230c5104db73df81002ba":[18,7,2,14,26],
-"structCANFD__OpenParams.html#a6015b28cab4113f4e90cb6f6c987249e":[18,7,2,14,11],
-"structCANFD__OpenParams.html#a605166451798701f755e70a44184f7ad":[18,7,2,14,3],
-"structCANFD__OpenParams.html#a63bc4f319cbb6a679e84dac046733068":[18,7,2,14,5],
-"structCANFD__OpenParams.html#a6b71cff5f6027a349386347fd4c94c7d":[18,7,2,14,15]
+"structCANFD__OpenParams.html#a25b6bfd6771e972b0c8f283bd5898461":[18,7,2,14,4]
 };

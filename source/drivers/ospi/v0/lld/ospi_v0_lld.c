@@ -503,6 +503,29 @@ uint32_t OSPI_lld_getPhyEnableSuccess(OSPILLD_Handle hOspi)
     return success;
 }
 
+void OSPI_lld_setDeviceType(OSPILLD_Handle hOspi, uint32_t deviceType)
+{
+    /* Check if hOspi is NULL */
+    if(hOspi != NULL)
+    {
+        /* Set the device type */
+        hOspi->deviceType = deviceType;
+    }
+}
+
+uint32_t OSPI_lld_getDeviceType(OSPILLD_Handle hOspi)
+{
+    uint32_t deviceType = OSPI_DEVICE_TYPE_FLASH;
+
+    if(hOspi != NULL)
+    {
+        /* Get the device type */
+        deviceType = hOspi->deviceType;
+    }
+
+    return deviceType;
+}
+
 int32_t OSPI_lld_enableDDR(OSPILLD_Handle hOspi)
 {
     int32_t status = OSPI_SYSTEM_SUCCESS;
@@ -2180,6 +2203,9 @@ static int32_t OSPI_programInstance(OSPILLD_Handle hOspi)
         /* Initialize phy enable status */
         hOspi->phyEnableSuccess = FALSE;
 
+        /* Initialize device type to NOR by default; ram drivers (e.g. PSRAM) override this during open */
+        hOspi->deviceType = OSPI_DEVICE_TYPE_FLASH;
+
         OSPI_lld_configResetPin(hOspi,OSPI_RESETPIN_DEDICATED);
 
         /* Enable OSPI Controller */
@@ -2206,6 +2232,9 @@ static uint8_t OSPI_getCmdExt(OSPILLD_Handle hOspi, uint8_t cmd)
             break;
         case OSPI_CMD_EXT_TYPE_NONE:
             cmdExt = OSPI_CMD_INVALID_OPCODE;
+            break;
+        case OSPI_CMD_EXT_TYPE_ZERO:
+            cmdExt = OSPI_CMD_ZERO_OPCODE;
             break;
         default:
             cmdExt = OSPI_CMD_INVALID_OPCODE;

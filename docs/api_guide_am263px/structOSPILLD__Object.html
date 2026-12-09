@@ -124,6 +124,8 @@ Data Fields</h2></td></tr>
 <tr class="separator:ae11d513ef807059f43880faff90cc3da"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7b4f4649a48b64ff3157b8a0a2e59020"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structOSPILLD__Object.html#a7b4f4649a48b64ff3157b8a0a2e59020">phyEnableSuccess</a></td></tr>
 <tr class="separator:a7b4f4649a48b64ff3157b8a0a2e59020"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a062274890f413b8fbcc203c8db319665"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structOSPILLD__Object.html#a062274890f413b8fbcc203c8db319665">deviceType</a></td></tr>
+<tr class="separator:a062274890f413b8fbcc203c8db319665"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a64a8001b2a6785322c3665c96c4bee12"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structOSPI__Transaction.html">OSPI_Transaction</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structOSPILLD__Object.html#a64a8001b2a6785322c3665c96c4bee12">currTrans</a></td></tr>
 <tr class="separator:a64a8001b2a6785322c3665c96c4bee12"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2aca28b06313fc8eff4bd8cc9b9f38c8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structOSPI__Transaction.html">OSPI_Transaction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structOSPILLD__Object.html#a2aca28b06313fc8eff4bd8cc9b9f38c8">trans</a></td></tr>
@@ -337,6 +339,21 @@ Data Fields</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>This has to be set from the flash driver if the PHY tuning completed successfully </p>
+
+</div>
+</div>
+<a id="a062274890f413b8fbcc203c8db319665"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a062274890f413b8fbcc203c8db319665">&#9670;&nbsp;</a></span>deviceType</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t OSPILLD_Object::deviceType</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Type of memory device connected to the OSPI controller. Refer <a class="el" href="ospi__lld_8h.html#OSPI_DeviceType">OSPI_DeviceType</a>. This has to be set from the flash/ram driver during open </p>
 
 </div>
 </div>

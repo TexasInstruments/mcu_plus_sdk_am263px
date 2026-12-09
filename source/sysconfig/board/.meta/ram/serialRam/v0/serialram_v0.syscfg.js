@@ -13,12 +13,43 @@ function getInstanceConfig(moduleInstance) {
 };
 let defaultDevice = soc.getDefaultDevice();
 
+function onPsramDeviceChange(inst, ui) {
+    let selectedConfig = soc.getPsramConfig(inst.psramDevice);
+    if (selectedConfig) {
+        inst.sramName = inst.psramDevice;
+        inst.sramSize = selectedConfig.ramSize;
+        inst.sramPageSize = selectedConfig.pageSize;
+        inst.sramDevId = selectedConfig.deviceId;
+        inst.sramManfId = selectedConfig.manufacturerId;
+        inst.sramCmdRd = selectedConfig.cmdRd;
+        inst.sramCmdWr = selectedConfig.cmdWr;
+        inst.sramCmdReset = selectedConfig.cmdReset;
+        inst.sramCmdRegRd = selectedConfig.cmdRegRd;
+        inst.sramCmdRegWr = selectedConfig.cmdRegWr;
+        inst.sramDummyClksRd = selectedConfig.dummyClksRd;
+        inst.sramDummyClksWr = selectedConfig.dummyClksWr;
+        inst.sramDummyClksCmd = selectedConfig.dummyClksCmd;
+        inst.sramCmdExtType = selectedConfig.cmdExtType || "NONE";
+        inst.sramEnableResetGpio = !!selectedConfig.resetGpio;
+
+        let mrConfig = selectedConfig.mrConfig || [];
+        const MR_MAX = 8;
+        for (let i = 0; i < MR_MAX; i++) {
+            let hasConfig = (i < mrConfig.length);
+            inst["mrEn" + i] = hasConfig;
+            inst["mrAddr" + i] = hasConfig ? parseInt(mrConfig[i].address, 16) : 0;
+            inst["mrVal" + i] = hasConfig ? parseInt(mrConfig[i].value, 16) : 0;
+            inst["mrValWidth" + i] = hasConfig ? (mrConfig[i].valWidth || "1") : "1";
+        }
+    }
+}
+
 let serialRam_module = {
     displayName: defaultDevice,
     collapsed: false,
     config : getConfigurables(),
     moduleStatic: {
-        modules: function(inst) {
+        modules: function() {
             return [{
                 name: "system_common",
                 moduleName: "/system_common",
@@ -34,6 +65,13 @@ function getConfigurables(){
     let config = [];
 
     config.push(
+        {
+            name: "psramDevice",
+            displayName: "PSRAM Device",
+            default: soc.getDefaultPsramName(),
+            options: soc.getPsramDeviceOptions(),
+            onChange: onPsramDeviceChange,
+        },
         {
             name: "sramName",
             displayName: defaultDevice + " Name",
@@ -51,6 +89,12 @@ function getConfigurables(){
             displayName: defaultDevice + " Page Size In Bytes",
             default: soc.getDefaultPsramConfig().pageSize,
             displayFormat: "dec",
+        },
+        {
+            name: "sramEnableResetGpio",
+            displayName: "Configure GPIO pin as Reset pin for PSRAM",
+            description: "Adds a GPIO (PSRAM_RST, GPIO66, output, default high) that the driver toggles to reset the PSRAM",
+            default: !!soc.getDefaultPsramConfig().resetGpio,
         },
         {
             name: "sramDevcfg",
@@ -115,6 +159,7 @@ function getConfigurables(){
                     options: [
                         { name: "REPEAT",  description: "Extension byte is the same as the command byte" },
                         { name: "INVERSE", description: "Extension byte is the bitwise inverse of the command byte" },
+                        { name: "ZERO",    description: "Extension byte is zero" },
                         { name: "NONE",    description: "No command extension byte" },
                     ],
                 },
@@ -195,6 +240,20 @@ function moduleInstances(inst) {
         moduleName: "/drivers/ospi/ospi",
         useArray: false,
     });
+
+    if (inst.sramEnableResetGpio) {
+        modInstances.push({
+            name: "resetGpioDriver",
+            displayName: "PSRAM Reset GPIO Configuration",
+            moduleName: "/drivers/gpio/gpio",
+            args: {
+                $name: "PSRAM_RST",
+                pinDir: "OUTPUT",
+                defaultValue: "1",
+                GPIO_n: { $assign: "GPIO66" },
+            },
+        });
+    }
 
     return (modInstances);
 }

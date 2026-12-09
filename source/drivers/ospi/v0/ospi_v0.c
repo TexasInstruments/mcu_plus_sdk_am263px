@@ -454,6 +454,32 @@ uint32_t OSPI_getPhyEnableSuccess(OSPI_Handle handle)
     return success;
 }
 
+void OSPI_setDeviceType(OSPI_Handle handle, uint32_t deviceType)
+{
+    OSPILLD_Handle hOspi;
+    if((OSPI_Handle) NULL != handle)
+    {
+        OSPI_Object *obj = ((OSPI_Config *)handle)->object;
+        hOspi = &obj->ospilldObject;
+        OSPI_lld_setDeviceType(hOspi, deviceType);
+    }
+}
+
+uint32_t OSPI_getDeviceType(OSPI_Handle handle)
+{
+    uint32_t deviceType = OSPI_DEVICE_TYPE_FLASH;
+    OSPILLD_Handle hOspi;
+
+    if((OSPI_Handle) NULL != handle)
+    {
+        OSPI_Object *obj = ((OSPI_Config *)handle)->object;
+        hOspi = &obj->ospilldObject;
+        deviceType = OSPI_lld_getDeviceType(hOspi);
+    }
+
+    return deviceType;
+}
+
 int32_t OSPI_enableDDR(OSPI_Handle handle)
 {
     int32_t status = SystemP_SUCCESS;

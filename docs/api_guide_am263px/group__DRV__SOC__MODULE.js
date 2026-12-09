@@ -100,6 +100,8 @@ var group__DRV__SOC__MODULE =
     [ "Soc_disableECAPHalt", "group__DRV__SOC__MODULE.html#gaf82bad0fcc61abe172f4ea112e32c632", null ],
     [ "SOC_generateOttoReset", "group__DRV__SOC__MODULE.html#ga14ab1731f184ef1dd12b954225dcba5d", null ],
     [ "SOC_selectIcssGpiMux", "group__DRV__SOC__MODULE.html#ga8d4e609bf319d11a408ef078fc1df0f7", null ],
+    [ "SOC_setResetCPSWBit", "group__DRV__SOC__MODULE.html#ga6b18d9ae7fcfa9084f57621a087c650d", null ],
+    [ "SOC_clearResetCPSWBit", "group__DRV__SOC__MODULE.html#ga5e5e352414910b246fb98d654bf86e76", null ],
     [ "SOC_virtToPhy", "group__DRV__SOC__MODULE.html#ga9a3dd12ed6ec3bce4b786744c5cb134d", null ],
     [ "SOC_phyToVirt", "group__DRV__SOC__MODULE.html#ga91e92e9398edf29e171ad3974ca8ef1d", null ],
     [ "SOC_getFlashDataBaseAddr", "group__DRV__SOC__MODULE.html#ga2830abb64f4f9a91ef77032e063b9418", null ],

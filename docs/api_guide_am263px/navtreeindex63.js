@@ -1,5 +1,15 @@
 var NAVTREEINDEX63 =
 {
+"structCpswStats__HostPort__2g.html#a695916bf94b472af7eab3f4fd1869cc3":[18,4,0,9,0,0,2],
+"structCpswStats__HostPort__2g.html#a6c20f49610b191e4b61083da08e2fdc4":[18,4,0,9,0,0,45],
+"structCpswStats__HostPort__2g.html#a78b31341a69b2da12c380ac16d9daa9e":[18,4,0,9,0,0,36],
+"structCpswStats__HostPort__2g.html#a801a58e92ae764c8f17e6a3e22243b2f":[18,4,0,9,0,0,34],
+"structCpswStats__HostPort__2g.html#a803b6a3607ab59125abf91f5141a7d01":[18,4,0,9,0,0,38],
+"structCpswStats__HostPort__2g.html#a88c023dd6f0bd6512c2468dd9f8cad2b":[18,4,0,9,0,0,49],
+"structCpswStats__HostPort__2g.html#a88e534c6f20490a1cf5df807a297dc69":[18,4,0,9,0,0,5],
+"structCpswStats__HostPort__2g.html#a89229594a1f9c3776fc3ea5437231d4c":[18,4,0,9,0,0,23],
+"structCpswStats__HostPort__2g.html#a8c0b4f985b0046ec75b53e72927f3a30":[18,4,0,9,0,0,29],
+"structCpswStats__HostPort__2g.html#a95d0e7f0061ead18abe942dea6b5bf16":[18,4,0,9,0,0,26],
 "structCpswStats__HostPort__2g.html#a975faadfa936e672b60f43cbfa895b32":[18,4,0,9,0,0,6],
 "structCpswStats__HostPort__2g.html#a976e3180209e6f591c7f6f92623d135a":[18,4,0,9,0,0,48],
 "structCpswStats__HostPort__2g.html#aa5633868e79abf1ba4fe602ee591e2f5":[18,4,0,9,0,0,41],
@@ -239,15 +249,5 @@ var NAVTREEINDEX63 =
 "structCpsw__Cfg.html#a9354af0c48fda33aaf5b9d2d11ce6928":[18,4,0,6,0,12,8],
 "structCpsw__Cfg.html#a9f6322f75c00b37cfd4a4876c4ee0f03":[18,4,0,6,0,12,11],
 "structCpsw__Cfg.html#aa661cd352d7cab143343990187960592":[18,4,0,6,0,12,5],
-"structCpsw__Cfg.html#ab58eb5b0e02c839dd383543e05778bdc":[18,4,0,6,0,12,14],
-"structCpsw__Cfg.html#ab83954db77d033afa350afc92b8de6e5":[18,4,0,6,0,12,7],
-"structCpsw__Cfg.html#ad62b7b5c4f099289bc5b0655506ef117":[18,4,0,6,0,12,3],
-"structCpsw__Cfg.html#af31aecf86f4f094f7c96bf7bf7018567":[18,4,0,6,0,12,1],
-"structCpsw__Cfg.html#af847ee39574cd49027beb9691ad69f77":[18,4,0,6,0,12,6],
-"structCpsw__Cfg.html#af9c345f9d9efe883197826b23e399e15":[18,4,0,6,0,12,0],
-"structCpsw__ClearInterVlanRouteMultiEgressInArgs.html":[18,4,0,6,0,7],
-"structCpsw__ClearInterVlanRouteMultiEgressInArgs.html#a4b0b1edc6d1f4b193070533fa04f76d8":[18,4,0,6,0,7,3],
-"structCpsw__ClearInterVlanRouteMultiEgressInArgs.html#a7504e65a940b069c3bf8caa90ca3be65":[18,4,0,6,0,7,0],
-"structCpsw__ClearInterVlanRouteMultiEgressInArgs.html#aa5675bb0e17c69f37ca5989c08bfa0c3":[18,4,0,6,0,7,2],
-"structCpsw__ClearInterVlanRouteMultiEgressInArgs.html#ac575700d9119bfa7971d0c10933ed194":[18,4,0,6,0,7,1]
+"structCpsw__Cfg.html#ab58eb5b0e02c839dd383543e05778bdc":[18,4,0,6,0,12,14]
 };

@@ -10,9 +10,9 @@
     "cmdReset": "0xFF",
     "cmdRegRd": "0x40",
     "cmdRegWr": "0xC0",
-    "dummyClksRd": 7,
-    "dummyClksWr": 3,
-    "dummyClksCmd": 5,
+    "dummyClksRd": 9,
+    "dummyClksWr": 4,
+    "dummyClksCmd": 9,
     "cmdExtType": "REPEAT",
     "pageSize": 1024,
     "mrConfig": [

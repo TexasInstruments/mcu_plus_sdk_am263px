@@ -396,6 +396,18 @@ int32_t OSPI_lld_phyReadAttackVector(OSPILLD_Handle hOspi, uint32_t offset)
 
     OSPI_lld_enableDacMode(hOspi);
 
+    /* PSRAM is volatile, so the attack vector has to be written before it can be
+     * read back and verified. NOR flash already has the attack vector present in
+     * its contents, so the write is skipped there. */
+    if(OSPI_lld_getDeviceType(hOspi) == OSPI_DEVICE_TYPE_PSRAM)
+    {
+        for(int i=0;i<count/4;i++)
+        {
+            uint32_t temp = (gOspiFlashAttackVector[4*i + 3]<<24)|(gOspiFlashAttackVector[4*i + 2]<<16)|(gOspiFlashAttackVector[4*i + 1]<<8)|(gOspiFlashAttackVector[4*i + 0]<<0);
+            src[i] = temp;
+        }
+    }
+
     for(int i=0;i<count/4;i++)
     {
         dst[i] = src[i];

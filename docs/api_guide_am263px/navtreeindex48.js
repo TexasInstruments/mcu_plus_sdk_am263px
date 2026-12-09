@@ -1,5 +1,15 @@
 var NAVTREEINDEX48 =
 {
+"group__ENETPHY__DP83TC812.html#gaf2bafb2f641e7c114ab763bce42a12a8":[18,4,0,13,5,6],
+"group__ENETPHY__DP83TC812.html#gga593ccc6f6c1b5bccecfdde1f1c805064a77b38eff9641dc38bef5ecd8ffac079a":[18,4,0,13,5,1,0],
+"group__ENETPHY__DP83TC812.html#gga593ccc6f6c1b5bccecfdde1f1c805064a9fa8c1ba1e0c1055a4c35e722b7e7cdb":[18,4,0,13,5,1,2],
+"group__ENETPHY__DP83TC812.html#gga593ccc6f6c1b5bccecfdde1f1c805064ad425583d1a13e5928b65f013c117cbbc":[18,4,0,13,5,1,1],
+"group__ENETPHY__DP83TG720.html":[18,4,0,13,6],
+"group__ENETPHY__DP83TG720.html#ga0a91fef5d713e39788daaa55c5e08bc3":[18,4,0,13,6,2],
+"group__ENETPHY__DP83TG720.html#ga0cf190a0cb1090e1ea0ec786fe723664":[18,4,0,13,6,6],
+"group__ENETPHY__DP83TG720.html#ga3a7610038d6083e47cde03de5826be5a":[18,4,0,13,6,9],
+"group__ENETPHY__DP83TG720.html#ga6af2f833dc221847f9c5363d1e73b280":[18,4,0,13,6,1],
+"group__ENETPHY__DP83TG720.html#ga87c2e43cdc608b5e86355fc3441c5c4e":[18,4,0,13,6,8],
 "group__ENETPHY__DP83TG720.html#gac936306da26e30ab5fd19d8e72b4f8f3":[18,4,0,13,6,7],
 "group__ENETPHY__DP83TG720.html#gacfbc3f6e56bc640f844ea68c2a0dff98":[18,4,0,13,6,4],
 "group__ENETPHY__DP83TG720.html#gadae6d9bbcd60715db008bb36cde194f7":[18,4,0,13,6,3],
@@ -239,15 +249,5 @@ var NAVTREEINDEX48 =
 "group__ENET__MAIN__API.html#ga3bbcab21b7e0b60b6435619466af44b1":[18,4,0,4,64],
 "group__ENET__MAIN__API.html#ga3c67a72c3ad192c57763a4acd13e5e75":[18,4,0,4,91],
 "group__ENET__MAIN__API.html#ga40325ec5d06d5d7788ec71609edd7ac0":[18,4,0,4,98],
-"group__ENET__MAIN__API.html#ga40859f551befdba0d34a90a869b7a5aa":[18,4,0,4,77],
-"group__ENET__MAIN__API.html#ga4244317c67802020a93c2ed38c9dd797":[18,4,0,4,18],
-"group__ENET__MAIN__API.html#ga430e2e1ae47bb4d4e2e428403328cb98":[18,4,0,4,102],
-"group__ENET__MAIN__API.html#ga4445d8da956049a363acc5200dac130d":[18,4,0,4,11],
-"group__ENET__MAIN__API.html#ga44d743e293f05540f6b993bfc0cc3429":[18,4,0,4,7],
-"group__ENET__MAIN__API.html#ga4710f1318cbf2089a92a50609a403c39":[18,4,0,4,106],
-"group__ENET__MAIN__API.html#ga4c9e2621d4205535ba983b354f58913f":[18,4,0,4,49],
-"group__ENET__MAIN__API.html#ga4cc5ea0b4f2f2000fe99d278312d3baa":[18,4,0,4,25],
-"group__ENET__MAIN__API.html#ga50430ec5b7d235b47c43a871408eb0b7":[18,4,0,4,15],
-"group__ENET__MAIN__API.html#ga52edc6a95643685e1f9452a3e5d03081":[18,4,0,4,100],
-"group__ENET__MAIN__API.html#ga5364c7a2830b3e9212bdad45dce26457":[18,4,0,4,70]
+"group__ENET__MAIN__API.html#ga40859f551befdba0d34a90a869b7a5aa":[18,4,0,4,77]
 };

@@ -32,6 +32,8 @@
 
 #include <string.h>
 #include <kernel/dpl/ClockP.h>
+#include <kernel/dpl/AddrTranslateP.h>
+#include <drivers/gpio.h>
 #include <drivers/hw_include/cslr_soc.h>
 #include <drivers/soc.h>
 #include "psram_ospi.h"
@@ -44,7 +46,16 @@
 #define OSPI_PSRAM_MR2_ADDRESS            0x00000002U
 #define OSPI_PSRAM_MR2_DEVICE_ID_MASK     0x18U       /* Device Identifier                   */
 
+/* ISSI device identification register */
+#define OSPI_PSRAM_ISSI_MANUFACTURER_ID     0x03U
+#define OSPI_PSRAM_ISSI_ID_REG_ADDRESS      0x00000000U
+#define OSPI_PSRAM_ISSI_VENDOR_ID_MASK      0x000FU     /* Vendor Identifier (bits 3:0)         */
+
 #define OSPI_PSRAM_RD_CAPTURE_DELAY       8U
+
+/* PSRAM RESET# GPIO comes from SysConfig via Ram_Attrs.*/
+#define OSPI_PSRAM_RESET_LOW_US           (20U)    
+#define OSPI_PSRAM_RESET_RECOVERY_US      (20U)           
 
 static uint8_t gReadBuf[OSPI_FLASH_ATTACK_VECTOR_SIZE] = { 0U };
 
@@ -58,8 +69,8 @@ static int32_t Psram_ospiReadId(Ram_Config *config, uint32_t *manufacturerId, ui
 static int32_t Psram_ospiReset(Ram_Config *config);
 static int32_t Psram_ospiWriteCmd(Ram_Config *config, uint8_t cmd, uint32_t writeOffset, uint8_t *txBuf, uint32_t txBufLen);
 static int32_t Psram_ospiPhyTune(Ram_Config *config);
-static void Psram_ospiDisxipEnable(void);
-static void Psram_ospiDisxipDisable(void);
+static void Psram_ospiDisxipEnable(Ram_Config *config);
+static void Psram_ospiDisxipDisable(Ram_Config *config);
 
 Ram_Fxns gPsramOspiFxns = {
     .openFxn = Psram_ospiOpen,
@@ -99,6 +110,8 @@ static int32_t Psram_ospiOpen(Ram_Config *config)
     {
         const OSPI_Attrs *ospi_attrs = ((OSPI_Config *)obj->ospiHandle)->attrs;
 
+        OSPI_setDeviceType(obj->ospiHandle, OSPI_DEVICE_TYPE_PSRAM);
+
         Psram_ospiReset(config);
 
         OSPI_configResetPin(obj->ospiHandle, OSPI_RESETPIN_DEDICATED);
@@ -115,7 +128,7 @@ static int32_t Psram_ospiOpen(Ram_Config *config)
 
         OSPI_setCmdExtType(obj->ospiHandle, config->devConfig->cmdExtType);
 
-        Psram_ospiDisxipEnable();
+        Psram_ospiDisxipEnable(config);
 
         /* Configure mode registers from syscfg */
         if((config->devConfig->mrCount > 0) && (config->devConfig->mrConfig != NULL))
@@ -207,19 +220,36 @@ static int32_t Psram_ospiReadId(Ram_Config *config, uint32_t *manufacturerId, ui
 {
     int32_t status = SystemP_SUCCESS;
     Ram_OspiPsramObject *obj = (Ram_OspiPsramObject *)(config->object);
-
     uint8_t cmd = config->devConfig->cmdRegRd;
     uint8_t numAddrBytes = obj->numAddrBytes;
     uint8_t dummyBits = config->devConfig->dummyClksCmd;
-    uint32_t cmdAddr = OSPI_PSRAM_MR1_ADDRESS;
+    uint32_t cmdAddr;
     uint8_t idCode[2] = { 0 };
+
+    if (config->attrs->manufacturerId == OSPI_PSRAM_ISSI_MANUFACTURER_ID)
+    {
+        cmdAddr = OSPI_PSRAM_ISSI_ID_REG_ADDRESS;
+    }
+    else
+    {
+        cmdAddr = OSPI_PSRAM_MR1_ADDRESS;
+    }
 
     status += Psram_ospiReadCmd(config, cmd, cmdAddr, dummyBits, numAddrBytes, idCode, sizeof(idCode)/sizeof(uint8_t));
 
     if(status == SystemP_SUCCESS)
     {
-        *manufacturerId = (uint32_t)idCode[0] & (OSPI_PSRAM_MR1_VENDOR_ID_MASK);
-		*deviceId = ((uint32_t)idCode[1] & (OSPI_PSRAM_MR2_DEVICE_ID_MASK)) >> (3);
+        if (config->attrs->manufacturerId == OSPI_PSRAM_ISSI_MANUFACTURER_ID)
+        {
+            uint16_t idReg = ((uint16_t)idCode[0] << 8) | idCode[1];
+            *manufacturerId = (uint32_t)(idReg & OSPI_PSRAM_ISSI_VENDOR_ID_MASK);  /* bits 3:0 */
+            *deviceId       = (uint32_t)(idReg >> 4);                              /* bits 15:4 */
+        }
+        else                       
+        {
+            *manufacturerId = (uint32_t)idCode[0] & (OSPI_PSRAM_MR1_VENDOR_ID_MASK);
+            *deviceId = ((uint32_t)idCode[1] & (OSPI_PSRAM_MR2_DEVICE_ID_MASK)) >> (3);
+        }
     }
 
     if((*manufacturerId != config->attrs->manufacturerId) || (*deviceId != config->attrs->deviceId))
@@ -309,7 +339,7 @@ static int32_t Psram_ospiRead(Ram_Config *config, uint32_t ramOffset, uint8_t *b
 
     /* Validate address input */
     if ((ramOffset + bufLen) > (attrs->ramSize))
-    {
+    {   
         status = SystemP_FAILURE;
     }
 
@@ -354,12 +384,25 @@ static int32_t Psram_ospiRead(Ram_Config *config, uint32_t ramOffset, uint8_t *b
     return status;
 }
 
-static int32_t Psram_ospiReset(Ram_Config *config)
+int32_t Psram_ospiReset(Ram_Config *config)
 {
     int32_t status = SystemP_SUCCESS;
 
-    status = Psram_ospiWriteCmd(config, config->devConfig->cmdReset, 0, NULL, 0);
+    if (config->attrs->resetGpioEnable != 0U)
+    {
+        uint32_t base = (uint32_t)AddrTranslateP_getLocalAddr(config->attrs->resetGpioBase);
+        uint32_t pin  = config->attrs->resetGpioPin;
 
+        GPIO_setDirMode(base, pin, GPIO_DIRECTION_OUTPUT);
+        GPIO_pinWriteLow(base, pin);     
+        ClockP_usleep(OSPI_PSRAM_RESET_LOW_US);
+        GPIO_pinWriteHigh(base, pin);    
+        ClockP_usleep(OSPI_PSRAM_RESET_RECOVERY_US);
+    }
+    else
+    {
+        status = Psram_ospiWriteCmd(config, config->devConfig->cmdReset, 0, NULL, 0);
+    }
     return status;
 }
 
@@ -425,6 +468,7 @@ static int32_t Psram_ospiPhyTune(Ram_Config *config)
              * settings in the controller and sweep read-capture-delay to find
              * a passing window.
              */
+            status = Psram_ospiWrite(config, 0U, gOspiFlashAttackVector, OSPI_FLASH_ATTACK_VECTOR_SIZE);
             OSPI_setReadDummyCycles(obj->ospiHandle, config->devConfig->dummyClksRd);
             OSPI_setCmdDummyCycles(obj->ospiHandle,  config->devConfig->dummyClksCmd);
 
@@ -484,19 +528,33 @@ static int32_t Psram_ospiPhyTune(Ram_Config *config)
     return status;
 }
 
-static void Psram_ospiDisxipEnable(void)
+static void Psram_ospiDisxipEnable(Ram_Config *config)
 {
     SOC_controlModuleUnlockMMR(SOC_DOMAIN_ID_MAIN, MSS_CTRL_PARTITION0);
     CSL_mss_ctrlRegs *mss = (CSL_mss_ctrlRegs *)CSL_MSS_CTRL_U_BASE;
-    mss->OSPI1_CONFIG_CONTROL = ((1U << 31U) | CSL_MSS_CTRL_OSPI1_CONFIG_CONTROL_OSPI_DDR_MODE_MASK);
+    uint32_t regVal = (1U << 31U) | CSL_MSS_CTRL_OSPI1_CONFIG_CONTROL_OSPI_DDR_MODE_MASK;
+
+    if (config->attrs->manufacturerId == OSPI_PSRAM_ISSI_MANUFACTURER_ID)
+    {
+        regVal |= CSL_MSS_CTRL_OSPI1_CONFIG_CONTROL_ADDRESS_TRANSLATE_EN_MASK;
+    }
+
+    mss->OSPI1_CONFIG_CONTROL = regVal;
     SOC_controlModuleLockMMR(SOC_DOMAIN_ID_MAIN, MSS_CTRL_PARTITION0);
 }
 
-static void Psram_ospiDisxipDisable(void)
+static void Psram_ospiDisxipDisable(Ram_Config *config)
 {
     SOC_controlModuleUnlockMMR(SOC_DOMAIN_ID_MAIN, MSS_CTRL_PARTITION0);
     CSL_mss_ctrlRegs *mss = (CSL_mss_ctrlRegs *)CSL_MSS_CTRL_U_BASE;
-    mss->OSPI1_CONFIG_CONTROL = CSL_MSS_CTRL_OSPI1_CONFIG_CONTROL_OSPI_DDR_MODE_MASK;
+    uint32_t regVal = CSL_MSS_CTRL_OSPI1_CONFIG_CONTROL_OSPI_DDR_MODE_MASK;
+
+    if (config->attrs->manufacturerId == OSPI_PSRAM_ISSI_MANUFACTURER_ID)
+    {
+        regVal |= CSL_MSS_CTRL_OSPI1_CONFIG_CONTROL_ADDRESS_TRANSLATE_EN_MASK;
+    }
+
+    mss->OSPI1_CONFIG_CONTROL = regVal;
     SOC_controlModuleLockMMR(SOC_DOMAIN_ID_MAIN, MSS_CTRL_PARTITION0);
 }
 

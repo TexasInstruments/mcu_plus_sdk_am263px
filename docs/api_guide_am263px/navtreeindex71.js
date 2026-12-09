@@ -1,5 +1,15 @@
 var NAVTREEINDEX71 =
 {
+"structMCAN__MsgRAMConfigParams.html#af4f4d48ef85a02e4f9e3d84af9ed5b6e":[18,7,26,8,9],
+"structMCAN__MsgRAMConfigParams.html#af8b0726ab6bbeeebb45337371bf515fe":[18,7,26,8,17],
+"structMCAN__MsgRAMConfigParams.html#af9ba015e0285c5ac8a8e8d3928be48e0":[18,7,26,8,22],
+"structMCAN__MsgRAMConfigParams.html#af9e2da0be45497553c93c4b7469273c7":[18,7,26,8,19],
+"structMCAN__ProtocolStatus.html":[18,7,26,7],
+"structMCAN__ProtocolStatus.html#a17ad0eb329e29a88cd8961f9064ebfbe":[18,7,26,7,5],
+"structMCAN__ProtocolStatus.html#a1bf1c5f25ce0ad02701487597eea9224":[18,7,26,7,8],
+"structMCAN__ProtocolStatus.html#a3635523b04a3681752e809ada431d64d":[18,7,26,7,4],
+"structMCAN__ProtocolStatus.html#a3faecaaf9dd46851c8b6e1bd53521394":[18,7,26,7,0],
+"structMCAN__ProtocolStatus.html#a42bb50172cfd6a8a345dd4c2eeed0002":[18,7,26,7,10],
 "structMCAN__ProtocolStatus.html#a5f604b801fc02e6acc3edd377295c553":[18,7,26,7,9],
 "structMCAN__ProtocolStatus.html#a673f70d521caa89898f9df5c4a238a60":[18,7,26,7,6],
 "structMCAN__ProtocolStatus.html#a6e9d87efae493102669e959389bd3cf4":[18,7,26,7,7],
@@ -239,15 +249,5 @@ var NAVTREEINDEX71 =
 "structMMCSDLLD__Object.html#a4c99ece053d5b80124017c8c5b130d98":[18,7,31,5,4],
 "structMMCSDLLD__Object.html#a582eaf0ff7d0c694ab2f3b9c9351baf8":[18,7,31,5,1],
 "structMMCSDLLD__Object.html#a723cbeeb95d778249cda12c89929f6f1":[18,7,31,5,9],
-"structMMCSDLLD__Object.html#a75786f6f92d061e8dcfe9286a02e5e28":[18,7,31,5,8],
-"structMMCSDLLD__Object.html#a8b3ccf901a5d2a8f27cd1cfb5b916c17":[18,7,31,5,0],
-"structMMCSDLLD__Object.html#aa7babb614f20f5d86b26764a82654d3a":[18,7,31,5,6],
-"structMMCSDLLD__Object.html#ace93691ea44659527d32f0e3a1233c09":[18,7,31,5,5],
-"structMMCSDLLD__Object.html#ad128b5539bc7b086f789e493ab78ba25":[18,7,31,5,3],
-"structMMCSDLLD__Object.html#ae4a51b787d8859cb3c11638f36e864ea":[18,7,31,5,2],
-"structMMCSDLLD__Object.html#aed3c9ee36c86c5a6d31a311c98c96c26":[18,7,31,5,11],
-"structMMCSDLLD__Object.html#af7e0a6efeaa912664b46280a98dc7c38":[18,7,31,5,7],
-"structMMCSDLLD__Transaction.html":[18,7,31,3],
-"structMMCSDLLD__Transaction.html#a23cd9693183115ddc3f242bacc9f1541":[18,7,31,3,3],
-"structMMCSDLLD__Transaction.html#a600999925b24041edc240731d1dd1261":[18,7,31,3,6]
+"structMMCSDLLD__Object.html#a75786f6f92d061e8dcfe9286a02e5e28":[18,7,31,5,8]
 };

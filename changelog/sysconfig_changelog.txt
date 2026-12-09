@@ -13196,3 +13196,30 @@ Date:   Thu Dec 3 13:47:51 2026 +0530
  xbar/.meta/xbar.syscfg.js                                                   |    8 +
  1571 files changed, 162571 insertions(+)
 
+========================================
+Changes from build on 2026-12-09 20:47:00
+Previous commit: 631dfd4b0826d10bd9ef5147f16580f31e74c5c7
+Current commit: 959757752e1caaeb0ee51da485ad24e48f02b091
+========================================
+
+commit 959757752e1caaeb0ee51da485ad24e48f02b091
+Author: Verma <l-verma@ti.com>
+Date:   Wed Sep 16 09:01:36 2026 +0530
+
+    am261x: OSPI: ISSI PSRAM enablement
+    
+    - Modify PSRAM Sysconfig json
+    - Add new option in extended opcode
+    - Add new option in Sysconfig to enable GPIO reset pin for PSRAM
+    
+    Fixes: MCUSDK-16034
+    
+    Signed-off-by: Lakshya Verma <l-verma@ti.com>
+
+ board/.meta/ram/serialRam/APS12808L-OBMx.json                      |  6 ++---
+ board/.meta/ram/serialRam/IS67WVO8M8EDALL.json                     | 26 ++++++++++++++++++++
+ board/.meta/ram/serialRam/soc/serialram_am261x.syscfg.js           | 40 +++++++++++++++++++++++++++---
+ board/.meta/ram/serialRam/templates/v0/ram_open_close_config.c.xdt |  6 +++++
+ board/.meta/ram/serialRam/v0/serialram_v0.syscfg.js                | 61 +++++++++++++++++++++++++++++++++++++++++++++-
+ 5 files changed, 132 insertions(+), 7 deletions(-)
+

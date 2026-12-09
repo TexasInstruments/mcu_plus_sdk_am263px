@@ -155,6 +155,12 @@ Functions</h2></td></tr>
 <tr class="memitem:ga524ac252821b7724dad54a843145a2e7"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga524ac252821b7724dad54a843145a2e7">OSPI_lld_getPhyEnableSuccess</a> (<a class="el" href="ospi__lld_8h.html#ad5f985cd90ddfb6100f3e4bffd425d2e">OSPILLD_Handle</a> handle)</td></tr>
 <tr class="memdesc:ga524ac252821b7724dad54a843145a2e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function fetches the phyEnableSuccess field in <a class="el" href="structOSPILLD__Object.html">OSPILLD_Object</a>.  <a href="group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga524ac252821b7724dad54a843145a2e7">More...</a><br /></td></tr>
 <tr class="separator:ga524ac252821b7724dad54a843145a2e7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga505be0a7583d19d2721aadea215967fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga505be0a7583d19d2721aadea215967fc">OSPI_lld_setDeviceType</a> (<a class="el" href="ospi__lld_8h.html#ad5f985cd90ddfb6100f3e4bffd425d2e">OSPILLD_Handle</a> handle, uint32_t deviceType)</td></tr>
+<tr class="memdesc:ga505be0a7583d19d2721aadea215967fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function sets the deviceType field in <a class="el" href="structOSPILLD__Object.html">OSPILLD_Object</a>. Has to be called from the flash/ram driver during open.  <a href="group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga505be0a7583d19d2721aadea215967fc">More...</a><br /></td></tr>
+<tr class="separator:ga505be0a7583d19d2721aadea215967fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:gae28624c78a680fa5f319dd15a1d4aa24"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#gae28624c78a680fa5f319dd15a1d4aa24">OSPI_lld_getDeviceType</a> (<a class="el" href="ospi__lld_8h.html#ad5f985cd90ddfb6100f3e4bffd425d2e">OSPILLD_Handle</a> handle)</td></tr>
+<tr class="memdesc:gae28624c78a680fa5f319dd15a1d4aa24"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function fetches the deviceType field in <a class="el" href="structOSPILLD__Object.html">OSPILLD_Object</a>.  <a href="group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#gae28624c78a680fa5f319dd15a1d4aa24">More...</a><br /></td></tr>
+<tr class="separator:gae28624c78a680fa5f319dd15a1d4aa24"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ga0158b2bd97a60a214810235bc5aac5d3"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga0158b2bd97a60a214810235bc5aac5d3">OSPI_lld_getProtocol</a> (<a class="el" href="ospi__lld_8h.html#ad5f985cd90ddfb6100f3e4bffd425d2e">OSPILLD_Handle</a> handle)</td></tr>
 <tr class="memdesc:ga0158b2bd97a60a214810235bc5aac5d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function returns the current protocol for which the transfer lines in OSPI driver is configured for.  <a href="group__DRV__OSPI__LLD__USER__INTERFACE__API__MODULE.html#ga0158b2bd97a60a214810235bc5aac5d3">More...</a><br /></td></tr>
 <tr class="separator:ga0158b2bd97a60a214810235bc5aac5d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -799,6 +805,72 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>1 if phyEnable was successful, 0 otherwise. </dd></dl>
+
+</div>
+</div>
+<a id="ga505be0a7583d19d2721aadea215967fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga505be0a7583d19d2721aadea215967fc">&#9670;&nbsp;</a></span>OSPI_lld_setDeviceType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void OSPI_lld_setDeviceType </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="ospi__lld_8h.html#ad5f985cd90ddfb6100f3e4bffd425d2e">OSPILLD_Handle</a>&#160;</td>
+          <td class="paramname"><em>handle</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>deviceType</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>This function sets the deviceType field in <a class="el" href="structOSPILLD__Object.html">OSPILLD_Object</a>. Has to be called from the flash/ram driver during open. </p>
+<dl class="section pre"><dt>Precondition</dt><dd>OSPI controller has been opened using <a class="el" href="group__DRV__OSPI__MODULE.html#gaf74c4b8836a43513f0b2c0a7893c02da" title="This function opens a given OSPI peripheral.">OSPI_open()</a></dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">handle</td><td>An <a class="el" href="ospi__lld_8h.html#ad5f985cd90ddfb6100f3e4bffd425d2e">OSPILLD_Handle</a> returned from an <a class="el" href="group__DRV__OSPI__MODULE.html#gaf74c4b8836a43513f0b2c0a7893c02da" title="This function opens a given OSPI peripheral.">OSPI_open()</a> </td></tr>
+    <tr><td class="paramname">deviceType</td><td>Type of memory device connected. Refer <a class="el" href="ospi__lld_8h.html#OSPI_DeviceType">OSPI_DeviceType</a> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="gae28624c78a680fa5f319dd15a1d4aa24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae28624c78a680fa5f319dd15a1d4aa24">&#9670;&nbsp;</a></span>OSPI_lld_getDeviceType()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t OSPI_lld_getDeviceType </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="ospi__lld_8h.html#ad5f985cd90ddfb6100f3e4bffd425d2e">OSPILLD_Handle</a>&#160;</td>
+          <td class="paramname"><em>handle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>This function fetches the deviceType field in <a class="el" href="structOSPILLD__Object.html">OSPILLD_Object</a>. </p>
+<dl class="section pre"><dt>Precondition</dt><dd>OSPI controller has been opened using <a class="el" href="group__DRV__OSPI__MODULE.html#gaf74c4b8836a43513f0b2c0a7893c02da" title="This function opens a given OSPI peripheral.">OSPI_open()</a></dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">handle</td><td>An <a class="el" href="ospi__lld_8h.html#ad5f985cd90ddfb6100f3e4bffd425d2e">OSPILLD_Handle</a> returned from an <a class="el" href="group__DRV__OSPI__MODULE.html#gaf74c4b8836a43513f0b2c0a7893c02da" title="This function opens a given OSPI peripheral.">OSPI_open()</a></td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Type of memory device connected. Refer <a class="el" href="ospi__lld_8h.html#OSPI_DeviceType">OSPI_DeviceType</a> </dd></dl>
 
 </div>
 </div>

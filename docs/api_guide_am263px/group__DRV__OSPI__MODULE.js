@@ -77,6 +77,8 @@ var group__DRV__OSPI__MODULE =
     [ "OSPI_enableModeBitsCmd", "group__DRV__OSPI__MODULE.html#ga9f8a3ee5c33cf3ca9e02319456d71330", null ],
     [ "OSPI_enableModeBitsRead", "group__DRV__OSPI__MODULE.html#gaafe5e8aa4ae563bd4c067dfca4b68d44", null ],
     [ "OSPI_getPhyEnableSuccess", "group__DRV__OSPI__MODULE.html#gab9fa291138465098c9e98ac074849e4c", null ],
+    [ "OSPI_setDeviceType", "group__DRV__OSPI__MODULE.html#ga4f326f395a0870a7f68bb9390fa7f3a9", null ],
+    [ "OSPI_getDeviceType", "group__DRV__OSPI__MODULE.html#gae8a0315f4883c7da51d6efc5c6b4d292", null ],
     [ "OSPI_cmdModeBitSet", "group__DRV__OSPI__MODULE.html#ga1fd1161bd5604bf6f1d407939482c955", null ],
     [ "OSPI_rdModeBitSet", "group__DRV__OSPI__MODULE.html#ga2f6f3296f315d5c519cb23757dbb26e8", null ],
     [ "OSPI_getProtocol", "group__DRV__OSPI__MODULE.html#ga6f1745f40bd55489e6b664ffeebf5273", null ],

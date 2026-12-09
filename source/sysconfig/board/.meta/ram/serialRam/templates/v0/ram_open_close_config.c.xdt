@@ -28,6 +28,11 @@ Ram_Attrs gRamAttrs_`config.sramName` =
     .pageSize = `config.sramPageSize`,
     .manufacturerId = `config.sramManfId`,
     .deviceId = `config.sramDevId`,
+    % if (instance.resetGpioDriver) {
+    .resetGpioEnable = 1U,
+    .resetGpioBase = `instance.resetGpioDriver.$name.toUpperCase()`_BASE_ADDR,
+    .resetGpioPin = `instance.resetGpioDriver.$name.toUpperCase()`_PIN,
+    % }
 };
 % }
 
@@ -52,6 +57,7 @@ Ram_Attrs gRamAttrs_`config.sramName` =
     % let cmdExtMacro = "OSPI_CMD_EXT_TYPE_NONE";
     % if (config.sramCmdExtType === "REPEAT")  { cmdExtMacro = "OSPI_CMD_EXT_TYPE_REPEAT"; }
     % if (config.sramCmdExtType === "INVERSE") { cmdExtMacro = "OSPI_CMD_EXT_TYPE_INVERSE"; }
+    % if (config.sramCmdExtType === "ZERO") { cmdExtMacro = "OSPI_CMD_EXT_TYPE_ZERO"; } 
     % if (enabledMrs.length > 0) {
 Ram_MrConfig gRamMrConfig_`config.sramName`[] =
 {

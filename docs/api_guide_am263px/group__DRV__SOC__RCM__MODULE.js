@@ -180,6 +180,8 @@ var group__DRV__SOC__RCM__MODULE =
     [ "SOC_rcmsetTraceClock", "group__DRV__SOC__RCM__MODULE.html#gafc87a951f9ae00016250bd908af8d23b", null ],
     [ "SOC_rcmsetClkoutClock", "group__DRV__SOC__RCM__MODULE.html#gaba20ae7ca247260c0dbcc47a74080c40", null ],
     [ "SOC_rcmSetPeripheralClock", "group__DRV__SOC__RCM__MODULE.html#ga08cdd8c1e06346ff8b94a4c1b052976a", null ],
+    [ "SOC_rcmSetCPSWResetBit", "group__DRV__SOC__RCM__MODULE.html#ga491ef53c043b8045f57a26e328bb5f3e", null ],
+    [ "SOC_rcmClearCPSWResetBit", "group__DRV__SOC__RCM__MODULE.html#ga1f9219e51ce15c3fe1a8c681d00d0f81", null ],
     [ "SOC_rcmGetResetCause", "group__DRV__SOC__RCM__MODULE.html#gafbd8b6582a98a93858817487da5bc747", null ],
     [ "SOC_rcmEnablePeripheralClock", "group__DRV__SOC__RCM__MODULE.html#gae1ee8b4c293decccd746d00699fc2ce2", null ],
     [ "SOC_rcmSetR5Clock", "group__DRV__SOC__RCM__MODULE.html#ga0f058573c0e1d26f01b26202fbb25f25", null ],

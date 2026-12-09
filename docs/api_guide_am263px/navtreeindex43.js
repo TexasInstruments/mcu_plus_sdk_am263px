@@ -1,5 +1,11 @@
 var NAVTREEINDEX43 =
 {
+"group__DRV__PINMUX__MODULE.html#gaeab12e46f2bbcbd2297a9b4dc68a3a0a":[18,7,35,114],
+"group__DRV__PINMUX__MODULE.html#gaeabb90ddb26844cc1d19b2374f84ce23":[18,7,35,128],
+"group__DRV__PINMUX__MODULE.html#gaed763cb943f040b863d8d481a11fcc88":[18,7,35,48],
+"group__DRV__PINMUX__MODULE.html#gaed92a7e8bf2584875dffd3caa6e0bbd5":[18,7,35,36],
+"group__DRV__PINMUX__MODULE.html#gaef2ae1c9d16a6be0496c1bfba79a701f":[18,7,35,150],
+"group__DRV__PINMUX__MODULE.html#gaf1fdd9c055f22a20b961dbb124f842c7":[18,7,35,189],
 "group__DRV__PINMUX__MODULE.html#gaf6cf808f60b0573e5cd0155b024269e7":[18,7,35,98],
 "group__DRV__PINMUX__MODULE.html#gaf76aa4e57af1ba3c7d94c6ce00f48993":[18,7,35,73],
 "group__DRV__PINMUX__MODULE.html#gaf78cd4238c2e6138e7ed3fbe4e5fe5cd":[18,7,35,166],
@@ -243,11 +249,5 @@ var NAVTREEINDEX43 =
 "group__DRV__RESOLVER__MODULE.html#gacd75f695846dc3142ac5a34a662fd0ef":[18,7,38,142],
 "group__DRV__RESOLVER__MODULE.html#gad231cd8c933c925d089abbbd5e7beb32":[18,7,38,156],
 "group__DRV__RESOLVER__MODULE.html#gad4464bbf93580bf43b15d415542c7313":[18,7,38,158],
-"group__DRV__RESOLVER__MODULE.html#gad52e5c1bce2364690fdffb56e81cacaa":[18,7,38,55],
-"group__DRV__RESOLVER__MODULE.html#gad6b001fc1dff8bd7141adec6632b3714":[18,7,38,108],
-"group__DRV__RESOLVER__MODULE.html#gad8348dd428b2b5f653041ac6796a07e9":[18,7,38,18],
-"group__DRV__RESOLVER__MODULE.html#gadb3967dc11c335aec4b322dac9c9a15f":[18,7,38,107],
-"group__DRV__RESOLVER__MODULE.html#gadb9920752beef0b50c0ca96062560124":[18,7,38,94],
-"group__DRV__RESOLVER__MODULE.html#gadc2519b6a3f5395e97cd84f254529892":[18,7,38,59],
-"group__DRV__RESOLVER__MODULE.html#gadcfc803ce0901847380787c857df910e":[18,7,38,49]
+"group__DRV__RESOLVER__MODULE.html#gad52e5c1bce2364690fdffb56e81cacaa":[18,7,38,55]
 };
