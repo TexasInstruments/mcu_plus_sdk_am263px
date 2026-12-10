@@ -1077565,3 +1077565,117 @@ Date:   Wed Dec 9 19:24:01 2026 +0530
  tools/usb_test_scripts/usb_vendor_bulk_echo_test.py                         |   316 +
  54466 files changed, 9402711 insertions(+)
 
+========================================
+Changes from build on 2026-12-10 20:49:46
+Previous commit: 856e8dd336f5af186729b5630cf8030b9004ac2b
+Current commit: 843a8d8f953a02cc180c0ba35d7d69e9597c5bfa
+========================================
+
+commit 843a8d8f953a02cc180c0ba35d7d69e9597c5bfa
+Author: thilak <t-karanam@ti.com>
+Date:   Thu Jul 23 12:13:43 2026 +0530
+
+    allsocs: docs: Add TSN Landing Page
+    
+    - Add TSN Landing page to all Socs.
+    - Callout covered and not covered features.
+    - Remove LLDP Docs for Compilation in AM62D.
+    - Add TSN Developer guide.
+    
+    Fixes: SITSW-12348
+    
+    Signed-off-by: Thilak <t-karanam@ti.com>
+
+ .../components/networking/diagram_src/clock_servo_architecture.drawio       |  55 +++++
+ .../components/networking/diagram_src/freq_stability_state_machine.drawio   |  43 ++++
+ docs_src/docs/api_guide/components/networking/diagram_src/gptp_hw.drawio    | 127 +++++++++++
+ docs_src/docs/api_guide/components/networking/diagram_src/gptp_roles.drawio |  76 +++++++
+ .../components/networking/diagram_src/phase_offset_state_machine.drawio     |  63 ++++++
+ .../api_guide/components/networking/diagram_src/quick_sync_timeline.drawio  | 133 ++++++++++++
+ .../components/networking/diagram_src/tsn_helper_libs_stack.drawio          |  34 +++
+ .../components/networking/diagram_src/uniconf_hw_config_flow.drawio         |  43 ++++
+ .../api_guide/components/networking/enet_cpsw_tsn_architecture_guide.md     | 421 ++++++++++++++++++++++++++++++++++++
+ .../docs/api_guide/components/networking/enet_cpsw_tsn_developer_guide.md   | 246 +++++++++++++++++++++
+ .../docs/api_guide/components/networking/enet_cpsw_tsn_gptp_apiguide.md     |   3 +
+ docs_src/docs/api_guide/components/networking/enet_cpsw_tsn_landing_page.md | 316 +++++++++++++++++++++++++++
+ docs_src/docs/api_guide/components/networking/networking.md                 |   3 +
+ docs_src/docs/api_guide/device/am243x/includes.cfg                          |   3 +
+ docs_src/docs/api_guide/device/am273x/includes.cfg                          |   3 +
+ docs_src/docs/api_guide/device/am64x/includes.cfg                           |   3 +
+ docs_src/docs/api_guide/images/networking/clock_servo_architecture.png      | Bin 0 -> 131454 bytes
+ docs_src/docs/api_guide/images/networking/freq_stability_state_machine.png  | Bin 0 -> 79167 bytes
+ docs_src/docs/api_guide/images/networking/gptp_hw.png                       | Bin 0 -> 93887 bytes
+ docs_src/docs/api_guide/images/networking/gptp_roles.png                    | Bin 0 -> 77040 bytes
+ docs_src/docs/api_guide/images/networking/phase_offset_state_machine.png    | Bin 0 -> 109501 bytes
+ docs_src/docs/api_guide/images/networking/quick_sync_timeline.png           | Bin 0 -> 162110 bytes
+ docs_src/docs/api_guide/images/networking/tsn_architecture.png              | Bin 0 -> 63667 bytes
+ docs_src/docs/api_guide/images/networking/tsn_helper_libs_stack.png         | Bin 0 -> 151991 bytes
+ docs_src/docs/api_guide/images/networking/uniconf_hw_config_flow.png        | Bin 0 -> 110126 bytes
+ 25 files changed, 1572 insertions(+)
+
+commit b12693c9f184fa0504d1343d160c356d27779b05
+Author: Srijit Chakraborty <s-chakraborty2@ti.com>
+Date:   Thu Dec 10 15:19:49 2026 +0530
+
+    allsoc: PRU Post-Build: Dummy commit to re-trigger Build Bot
+    
+    Fixes: PINDSW-11891
+    
+    Signed-off-by: Srijit Chakraborty <s-chakraborty2@ti.com>
+
+commit 129b5c360a866416bc8d5214fff2c8a76ae5ee92
+Author: Srijit Chakraborty <s-chakraborty2@ti.com>
+Date:   Thu Dec 10 12:07:02 2026 +0530
+
+    allsoc: PRU post-build: Ensure corrupted firmware header is not used
+    
+    Used cat and mv together with && seperator to ensure if cat command fails
+    mv command is not executed
+    
+    Fixes: PINDSW-11891
+    
+    Signed-off-by: Srijit Chakraborty <s-chakraborty2@ti.com>
+
+ .project/templates/makefile_pru.xdt | 3 +--
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+
+commit 7cb428967f21f46739f58c05a75586a8f76db3aa
+Author: arjun <x1243307@ti.com>
+Date:   Mon Nov 30 12:33:41 2026 +0530
+
+    am26xx: uart: uart_hld document update
+    
+    - Update usage guideline in uart_hld.md
+    
+    Fixes: MCUSDK-14974
+    
+    Signed-off-by: Arjun M V <arjunmv@ti.com>
+
+ docs_src/docs/api_guide/components/drivers/uart_hld.md | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 5c8728a8026a2bfb7d17f466f7af8bca429d4a9e
+Author: BensenBernard <b-bernard@ti.com>
+Date:   Mon Dec 7 11:40:39 2026 +0530
+
+    am26xx: freertos: add stream_buffer.c to library build
+    
+    - Add missing stream_buffer.c from FreeRTOS-Kernel to
+    the FreeRTOS library build for am26xx devices.
+    
+    Fixes: MCUSDK-16120
+    
+    Signed-off-by: Bensen Bernard <b-bernard@ti.com>
+
+ source/kernel/freertos/.project/project_am261x.js            | 1 +
+ source/kernel/freertos/.project/project_am263px.js           | 1 +
+ source/kernel/freertos/.project/project_am263x.js            | 1 +
+ source/kernel/freertos/makefile.am261x.r5f-mpu.ti-arm-clang  | 1 +
+ source/kernel/freertos/makefile.am261x.r5f.iar-arm           | 1 +
+ source/kernel/freertos/makefile.am261x.r5f.ti-arm-clang      | 1 +
+ source/kernel/freertos/makefile.am263px.r5f-mpu.ti-arm-clang | 1 +
+ source/kernel/freertos/makefile.am263px.r5f.ti-arm-clang     | 1 +
+ source/kernel/freertos/makefile.am263x.r5f-mpu.ti-arm-clang  | 1 +
+ source/kernel/freertos/makefile.am263x.r5f.ti-arm-clang      | 1 +
+ 10 files changed, 10 insertions(+)
+

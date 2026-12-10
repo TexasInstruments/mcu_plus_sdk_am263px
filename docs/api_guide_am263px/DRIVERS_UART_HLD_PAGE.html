@@ -191,6 +191,7 @@ Workaround for Large Transfers (&gt; 4,095 bytes)</h2>
 </div><!-- fragment --><h1><a class="anchor" id="autotoc_md1247"></a>
 Important Usage Guidelines</h1>
 <ul>
+<li>If any driver parameter needs to be reconfigured, the proper reset sequence must be followed, and <a class="el" href="group__DRV__UART__MODULE.html#gab540e9ef2a649eeff29085cfa653d097" title="This function opens a given UART peripheral.">UART_open()</a> must be called again for the changes to take effect. On-the-fly configuration changes will not be reflected in the UART IP.</li>
 <li>In case of DMA mode, as R5F core is not Cache Coherent, Cache Writeback is required if R5F writes to the buffers. And before reading the buffers, application needs to invalidate those. Please refer <a class="el" href="EXAMPLES_DRIVERS_UART_ECHO_DMA.html">UART Echo DMA</a>.</li>
 </ul>
 <h1><a class="anchor" id="autotoc_md1248"></a>

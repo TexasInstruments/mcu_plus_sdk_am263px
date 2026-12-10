@@ -47,6 +47,7 @@ FILES_common := \
     queue.c \
     list.c \
     heap_3.c \
+    stream_buffer.c \
     FreeRTOS_POSIX_clock.c \
     FreeRTOS_POSIX_mqueue.c \
     FreeRTOS_POSIX_pthread_barrier.c \
