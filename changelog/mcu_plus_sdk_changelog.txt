@@ -1077722,3 +1077722,39 @@ Date:   Thu Dec 10 22:42:17 2026 +0530
  .../am263x-cc/icss_m0_pru0_fw/ti-pru-cgt/example.projectspec                     | 2 +-
  4 files changed, 4 insertions(+), 4 deletions(-)
 
+========================================
+Changes from build on 2026-12-13 20:49:14
+Previous commit: 062c53cc35a6b89e5345e9fb11fe5bb5606e1ade
+Current commit: c9acf96992972e61d4adaaebdbb48e8811dac958
+========================================
+
+commit c9acf96992972e61d4adaaebdbb48e8811dac958
+Author: Hemanth Nanthakumar <x1134501@ti.com>
+Date:   Fri Dec 11 21:26:53 2026 +0530
+
+    am64x/243x: test: fix test_taskLoad failure on R5F
+    
+     - run test_taskLoad before test_atomics so pong CPU load is
+     not diluted below 30%
+    
+    Fixes: SITSW-14036
+    
+    Signed-off-by: Hemanth Nanthakumar <n-hemanth@ti.com>
+
+ test/kernel/freertos/test_freertos.c | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+
+commit 9fde8851695037fb4a4935217c28d05e6ef563b8
+Author: Jincy V <x1138984@ti.com>
+Date:   Fri Dec 11 19:11:22 2026 +0530
+
+    am64x/am243x: docs: update datasheet for 12.02.00
+    
+    - Update datasheet performance numbers from 12.02.00 test logs
+    
+    Fixes: MCUSDK-4177
+    Signed-off-by: Jincy V <v-jincy@ti.com>
+
+ .../api_guide/datasheet/device/am64x_am243x/datasheet_am64x_am243x_evm.md   | 182 ++++++++++++++++++------------------
+ 1 file changed, 91 insertions(+), 91 deletions(-)
+
