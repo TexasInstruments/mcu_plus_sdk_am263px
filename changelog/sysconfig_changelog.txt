@@ -13223,3 +13223,25 @@ Date:   Wed Sep 16 09:01:36 2026 +0530
  board/.meta/ram/serialRam/v0/serialram_v0.syscfg.js                | 61 +++++++++++++++++++++++++++++++++++++++++++++-
  5 files changed, 132 insertions(+), 7 deletions(-)
 
+========================================
+Changes from build on 2026-12-14 20:47:00
+Previous commit: 959757752e1caaeb0ee51da485ad24e48f02b091
+Current commit: a193edb43d05d8f08b9ed87069b815f4eb41bcbe
+========================================
+
+commit a193edb43d05d8f08b9ed87069b815f4eb41bcbe
+Author: BensenBernard <b-bernard@ti.com>
+Date:   Wed Dec 2 13:47:15 2026 +0530
+
+    am26xx: memory_configurator: fix NOINT to NOINIT in section types
+    
+    - Fix section type option from NOINT to NOINIT
+    
+    Fixes: MCUSDK-15276
+    
+    Signed-off-by: Bensen Bernard <b-bernard@ti.com>
+
+ memory_configurator/.meta/section.syscfg.js               | 2 +-
+ memory_configurator/.meta/templates/linker_iararm.icf.xdt | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+

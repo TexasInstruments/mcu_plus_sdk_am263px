@@ -233,7 +233,7 @@ function addModuleInstances(inst) {
 }
 
 function getSectionTypeOptions(){
-    let options = [{ name: "LOAD" }, { name: "DSECT" }, { name: "COPY" }, { name: "NOLOAD" }, { name: "NOINT" }]
+    let options = [{ name: "LOAD" }, { name: "DSECT" }, { name: "COPY" }, { name: "NOLOAD" }, { name: "NOINIT" }]
 
     if (general_module !== undefined) {
 

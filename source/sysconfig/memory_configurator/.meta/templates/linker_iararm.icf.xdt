@@ -205,7 +205,7 @@ place in `load_memory` {
 %   }
 
 %//initialize by copy { readwrite };
-// Mark sections as uninitialized (noload/noint) for shared memory
+// Mark sections as uninitialized (noload/noinit) for shared memory
 do not initialize {
 %   for(let i = 0; i < noinit_section.length; i++) {
     section `noinit_section[i]`,
