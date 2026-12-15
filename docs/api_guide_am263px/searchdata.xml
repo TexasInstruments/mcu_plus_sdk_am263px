@@ -41823,7 +41823,7 @@
     <field name="name">etpwm.h</field>
     <field name="url">etpwm_8h_source.html#l04638</field>
     <field name="keywords"></field>
-    <field name="text">EPWM_setDeadBandControlShadowLoadMode uint32_t base EPWM_DeadBandControlLoadMode loadMode HW_WR_REG16 base CSL_EPWM_DBCTL2 HW_RD_REG16 base CSL_EPWM_DBCTL2 uint16_t CSL_EPWM_DBCTL2_LOADDBCTLMODE_MASK uint16_t CSL_EPWM_DBCTL2_LOADDBCTLMODE_MASK uint16_t loadMode</field>
+    <field name="text">EPWM_setDeadBandControlShadowLoadMode uint32_t base EPWM_DeadBandControlLoadMode loadMode HW_WR_REG16 base CSL_EPWM_DBCTL2 HW_RD_REG16 base CSL_EPWM_DBCTL2 uint16_t CSL_EPWM_DBCTL2_LOADDBCTLMODE_MASK uint16_t CSL_EPWM_DBCTL2_SHDWDBCTLMODE_MASK uint16_t loadMode</field>
   </doc>
   <doc>
     <field name="type">source</field>

@@ -2965,7 +2965,7 @@ $(document).ready(function(){initNavTree('etpwm_8h_source.html',''); initResizab
 <div class="line"><a name="l04644"></a><span class="lineno"> 4644</span>&#160;    HW_WR_REG16(base + CSL_EPWM_DBCTL2,</div>
 <div class="line"><a name="l04645"></a><span class="lineno"> 4645</span>&#160;        ((HW_RD_REG16(base + CSL_EPWM_DBCTL2) &amp;</div>
 <div class="line"><a name="l04646"></a><span class="lineno"> 4646</span>&#160;        ~(uint16_t)CSL_EPWM_DBCTL2_LOADDBCTLMODE_MASK) |</div>
-<div class="line"><a name="l04647"></a><span class="lineno"> 4647</span>&#160;        (uint16_t)(CSL_EPWM_DBCTL2_LOADDBCTLMODE_MASK | (uint16_t)loadMode)));</div>
+<div class="line"><a name="l04647"></a><span class="lineno"> 4647</span>&#160;        (uint16_t)(CSL_EPWM_DBCTL2_SHDWDBCTLMODE_MASK | (uint16_t)loadMode)));</div>
 <div class="line"><a name="l04648"></a><span class="lineno"> 4648</span>&#160;}</div>
 <div class="line"><a name="l04649"></a><span class="lineno"> 4649</span>&#160; </div>
 <div class="line"><a name="l04650"></a><span class="lineno"> 4650</span>&#160;<span class="comment">//*****************************************************************************</span></div>

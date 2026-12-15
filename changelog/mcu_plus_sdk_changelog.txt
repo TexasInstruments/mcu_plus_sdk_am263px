@@ -1132262,3 +1132262,28 @@ Date:   Fri Dec 11 20:03:23 2026 +0530
  tools/usb_test_scripts/usb_vendor_bulk_echo_test.py                         |   316 +
  54487 files changed, 9404225 insertions(+)
 
+========================================
+Changes from build on 2026-12-15 20:49:13
+Previous commit: 8f9feae405946cb18623af3fdf504662cb5b5313
+Current commit: 1b7ce632c4b70f1efccdefea3ee3c41980057f31
+========================================
+
+commit 1b7ce632c4b70f1efccdefea3ee3c41980057f31
+Author: Sanjeev Karaiyan <sanjeevk@ti.com>
+Date:   Tue Nov 3 19:09:45 2026 +0530
+
+    am263x/am263px/am261x: epwm: fix deadband api bug
+    
+    Fix EPWM_setDeadBandControlShadowLoadMode to OR in the
+    CSL_EPWM_DBCTL2_SHDWDBCTLMODE_MASK (the shadow-enable bit)
+    instead of CSL_EPWM_DBCTL2_LOADDBCTLMODE_MASK, so
+    loadMode is correctly written into bits 1:0 while
+    bit 2 (shadow enable) is properly set.
+    
+    Fixes: MCUSDK-16039
+    
+    Signed-off-by: Sanjeev Karaiyan <sanjeevk@ti.com>
+
+ source/drivers/epwm/v1/etpwm.h | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+

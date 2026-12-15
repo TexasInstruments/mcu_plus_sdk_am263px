@@ -4644,7 +4644,7 @@ EPWM_setDeadBandControlShadowLoadMode(uint32_t base,
     HW_WR_REG16(base + CSL_EPWM_DBCTL2,
         ((HW_RD_REG16(base + CSL_EPWM_DBCTL2) &
         ~(uint16_t)CSL_EPWM_DBCTL2_LOADDBCTLMODE_MASK) |
-        (uint16_t)(CSL_EPWM_DBCTL2_LOADDBCTLMODE_MASK | (uint16_t)loadMode)));
+        (uint16_t)(CSL_EPWM_DBCTL2_SHDWDBCTLMODE_MASK | (uint16_t)loadMode)));
 }
 
 //*****************************************************************************
