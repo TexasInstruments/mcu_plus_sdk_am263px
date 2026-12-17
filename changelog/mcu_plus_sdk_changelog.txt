@@ -1132287,3 +1132287,47 @@ Date:   Tue Nov 3 19:09:45 2026 +0530
  source/drivers/epwm/v1/etpwm.h | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
+========================================
+Changes from build on 2026-12-17 20:50:10
+Previous commit: 1b7ce632c4b70f1efccdefea3ee3c41980057f31
+Current commit: f119bcac998c376d43459cca8a72c4645faf905e
+========================================
+
+commit f119bcac998c376d43459cca8a72c4645faf905e
+Author: Rajesh Chinnasamy <rajesh.chinnasamy@ti.com>
+Date:   Thu Nov 5 13:07:59 2026 +0530
+
+    am26xx: ccm: fix selftest key
+    
+     - Updated selftest key of type value.
+     - Updated testcase accordingly.
+    
+    Fixes: PROC_SDL-9517
+    
+    Signed-off-by: Rajesh Chinnasamy <rajesh.chinnasamy@ti.com>
+
+ source/sdl/r5/v0/am261x/sdl_ccm.c          |  2 +-
+ source/sdl/r5/v0/am263px/sdl_ccm.c         |  2 +-
+ source/sdl/r5/v0/am263x/sdl_ccm.c          |  2 +-
+ test/sdl/ccm/ccm_func_test/ccm_func_test.c | 30 +++++++++++++++++++++++++++++-
+ 4 files changed, 32 insertions(+), 4 deletions(-)
+
+commit 92e95831de49d026d95ea8bcc7fd46df40853ebe
+Author: BensenBernard <b-bernard@ti.com>
+Date:   Tue Dec 15 14:14:31 2026 +0530
+
+    all: dpl: fix interger overflow on heap
+    
+    - Add validation to integer overflow in HeapMalloc
+    - Add test to verify protection against integer overflow
+    - Test overflow during heap structure size addition
+    - Test overflow during alignment padding addition
+    
+    Fixes: MCUSDK-16121
+    
+    Signed-off-by: Bensen Bernard <b-bernard@ti.com>
+
+ source/kernel/nortos/dpl/common/HeapP_internal.c | 24 +++++++++++++++++++++---
+ test/kernel/dpl/test_dpl.c                       | 49 +++++++++++++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 70 insertions(+), 3 deletions(-)
+

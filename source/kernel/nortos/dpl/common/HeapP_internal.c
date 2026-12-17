@@ -136,13 +136,31 @@ void * pvHeapMalloc( StaticHeap_t *heap, size_t xWantedSize )
             {
                 WantedSize += xHeapStructSize;
 
+                /* Check for integer overflow. */
+                if( WantedSize < xHeapStructSize )
+                {
+                    /* Overflow detected, set WantedSize to 0 to fail allocation. */
+                    WantedSize = 0U;
+                }
+
                 /* Ensure that blocks are always aligned to the required number
                  * of bytes. */
-                if( ( WantedSize & heapBYTE_ALIGNMENT_MASK ) != 0x00U )
+                if( ( WantedSize > 0U ) && ( ( WantedSize & heapBYTE_ALIGNMENT_MASK ) != 0x00U ) )
                 {
                     /* Byte alignment required. */
-                    WantedSize +=( heapBYTE_ALIGNMENT - (size_t)( WantedSize & heapBYTE_ALIGNMENT_MASK ) );
-                    DebugP_assert( ( WantedSize &  heapBYTE_ALIGNMENT_MASK) == 0U );
+                    size_t xAlignmentAmount = heapBYTE_ALIGNMENT - (size_t)( WantedSize & heapBYTE_ALIGNMENT_MASK );
+
+                    /* Check for overflow. */
+                    if( WantedSize + xAlignmentAmount < WantedSize )
+                    {
+                        /* Overflow detected, set WantedSize to 0 to fail allocation. */
+                        WantedSize = 0U;
+                    }
+                    else
+                    {
+                        WantedSize += xAlignmentAmount;
+                        DebugP_assert( ( WantedSize &  heapBYTE_ALIGNMENT_MASK) == 0U );
+                    }
                 }
             }
 

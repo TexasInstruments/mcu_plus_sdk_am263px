@@ -769,7 +769,7 @@ int32_t SDL_CCM_selfTest (SDL_CCM_Inst instance,
 
             case SDL_CCM_SELFTEST_POLARITY_INVERSION:
             case SDL_CCM_SELFTEST_TYPE_ERROR_FORCING:
-                selfTestTypeValue = SDL_MCU_ARMSS_CCMR5_MKEY_ERR_FORCE_MODE;
+                selfTestTypeValue = SDL_MCU_ARMSS_CCMR5_MKEY_SELF_TEST_ERR_FORCE_MODE;
                 break;
 
             default:
