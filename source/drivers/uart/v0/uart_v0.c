@@ -138,9 +138,6 @@ static int32_t UART_checkOpenParams(const UART_Params *prms);
 #define UART_TIMEOUTL                       (0x98U)
 #define UART_TIMEOUTH                       (0x9CU)
 
-#define UART_EFR2                             (0x8CU)
-#define UART_EFR2_TIMEOUT_BEHAVE_SHIFT        (0x6U)
-#define UART_EFR2_TIMEOUT_BEHAVE_MASK         (0x6U)
 
 /* ========================================================================== */
 /*                         Structures and Enums                               */

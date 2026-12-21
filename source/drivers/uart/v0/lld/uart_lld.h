@@ -660,9 +660,11 @@ uint32_t UART_getBaseAddr_lld(UARTLLD_Handle handle);
  *
  *  \param  baseAddr    Memory address of the UART instance being used.
  *
+ *  \return #SystemP_SUCCESS if successful; else #SystemP_FAILURE on failure
+ *
  *  \sa     #UART_open
  */
-void UART_enableLoopbackMode(uint32_t baseAddr);
+int32_t UART_enableLoopbackMode(uint32_t baseAddr);
 
 /**
  *  \brief  Function to disable loopback mode. This function is for internal use.
@@ -670,9 +672,11 @@ void UART_enableLoopbackMode(uint32_t baseAddr);
  *
  *  \param  baseAddr    Memory address of the UART instance being used.
  *
+ *  \return #SystemP_SUCCESS if successful; else #SystemP_FAILURE on failure
+ *
  *  \sa     #UART_open
  */
-void UART_disableLoopbackMode(uint32_t baseAddr);
+int32_t UART_disableLoopbackMode(uint32_t baseAddr);
 
 /**
  *  \brief  This API Initializes the UART instance
