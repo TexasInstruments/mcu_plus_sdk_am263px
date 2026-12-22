@@ -93971,3 +93971,27 @@ Date:   Mon Dec 21 10:22:41 2026 +0530
  utils/include/enet_udmautils.h                                              |   202 +
  6994 files changed, 1246401 insertions(+)
 
+========================================
+Changes from build on 2026-12-22 20:49:25
+Previous commit: d78e77fa9ae0e0a49832e2ca6552147ffa12e4ac
+Current commit: e0cc49a1414c52dcf509ec25abaea09e48e9cdc5
+========================================
+
+commit e0cc49a1414c52dcf509ec25abaea09e48e9cdc5
+Author: Souraduti Parui <s-parui@ti.com>
+Date:   Fri Dec 11 16:26:20 2026 +0530
+
+    am243x: memory: change enet cli mem map
+    
+    - Memory map of Enet Cli example for
+      AM243x-lp was touching SBL Memory
+      causing uart boot mode to fail.
+      This PR fixes that.
+    
+    Fixes: SITSW-13957
+    
+    Signed-off-by: Souraduti Parui <s-parui@ti.com>
+
+ examples/enet_cli_app/am243x-lp/r5fss0-0_freertos/example.syscfg | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+

@@ -1241352,3 +1241352,29 @@ Date:   Wed Dec 16 14:39:27 2026 +0530
  tools/usb_test_scripts/usb_vendor_bulk_echo_test.py                         |   316 +
  54490 files changed, 9407484 insertions(+)
 
+========================================
+Changes from build on 2026-12-22 20:49:19
+Previous commit: 0b1ccac5650ee05a789d62178460906f625b62f9
+Current commit: 9d324e81759fd9dde9197606d0572b1423731cce
+========================================
+
+commit 9d324e81759fd9dde9197606d0572b1423731cce
+Author: rohith <rohith.rajan@ti.com>
+Date:   Mon Dec 21 16:20:16 2026 +0530
+
+    am273x: mibspi: r5f: Fix the mibspi build issue
+    
+        * This is the fix for the mibspi_loopback-dma
+          example on r5f running nortos in am273x
+        * update the mibspi_loopback_dma.c file
+          perfom the cache invalidation before
+          reading the Rx buffer
+    
+    Fixes: SITSW-14079
+    
+    Signed-off-by: rohith <rohith.rajan@ti.com>
+
+ .../drivers/mibspi/mibspi_loopback_dma/am273x-evm/r5fss0-0_nortos/example.syscfg | 22 +++++-----------------
+ examples/drivers/mibspi/mibspi_loopback_dma/mibspi_loopback_dma.c                |  6 +++---
+ 2 files changed, 8 insertions(+), 20 deletions(-)
+
