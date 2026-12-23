@@ -1241378,3 +1241378,24 @@ Date:   Mon Dec 21 16:20:16 2026 +0530
  examples/drivers/mibspi/mibspi_loopback_dma/mibspi_loopback_dma.c                |  6 +++---
  2 files changed, 8 insertions(+), 20 deletions(-)
 
+========================================
+Changes from build on 2026-12-23 20:50:38
+Previous commit: 9d324e81759fd9dde9197606d0572b1423731cce
+Current commit: 2059cd15353e714bdbbbc0d303b575756ed3fe0d
+========================================
+
+commit 2059cd15353e714bdbbbc0d303b575756ed3fe0d
+Author: Sri Ram Devineni <s-devineni@ti.com>
+Date:   Tue Dec 22 17:16:27 2026 +0530
+
+    am64x/am243x: docs:  Remove  link to license.txt from docs
+    
+    - Remove refernce to license.txt in docs
+    
+    Fixes: MCUSDK-4177
+    
+    Signed-off-by: Sri Ram Devineni <s-devineni@ti.com>
+
+ docs_src/docs/api_guide/main_page/main_page.md | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+

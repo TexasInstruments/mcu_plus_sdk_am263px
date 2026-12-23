@@ -93995,3 +93995,27 @@ Date:   Fri Dec 11 16:26:20 2026 +0530
  examples/enet_cli_app/am243x-lp/r5fss0-0_freertos/example.syscfg | 3 ++-
  1 file changed, 2 insertions(+), 1 deletion(-)
 
+========================================
+Changes from build on 2026-12-23 20:50:45
+Previous commit: e0cc49a1414c52dcf509ec25abaea09e48e9cdc5
+Current commit: 29a50e29b1d55cc9f4f7afdb9f62727be2875e1d
+========================================
+
+commit 29a50e29b1d55cc9f4f7afdb9f62727be2875e1d
+Author: Souraduti Parui <s-parui@ti.com>
+Date:   Wed Dec 23 10:04:43 2026 +0530
+
+    am243x: cli: fix enet cli debug build
+    
+    - Enet Cli Example debug build memory
+      was insufficient for AM243x-lp, this
+      commit allocates all of 1.5MB MSRAM
+      except SBL memory
+    
+    Fixes: SITSW-13957
+    
+    Signed-off-by: Souraduti Parui <s-parui@ti.com>
+
+ examples/enet_cli_app/am243x-lp/r5fss0-0_freertos/example.syscfg | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
